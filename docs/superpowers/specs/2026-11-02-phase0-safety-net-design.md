@@ -55,11 +55,11 @@ Each PR has one purpose (CONTRIBUTING rule 1). PRs 4 and 5 may be split per endp
 
 | Service | Details |
 |---|---|
-| `app` | Built from `fpm-nginx_xdebug.dockerfile` with xdebug disabled. Mounts the repo, then overlays `tests/stack/config.php`, `tests/stack/versions.txt` and `tests/stack/check-ban.php` onto the gitignored paths in `public/`. |
+| `app` | Built from `tests/stack/app.dockerfile` (serversideup 8.5, no xdebug). The repo is **copied into the image**, not bind-mounted, so a test run never touches the developer's `public/*.json` or dev config. Test versions of `config.php`, `versions.txt`, `check-ban.php` and `countdown-settings.php` are copied over the gitignored paths. `public/{tracker,rejections,errors}.json` are symlinks into a shared `state` volume, which also holds the PHP error log and the giveaway log. |
 | `redis` | `network_mode: service:app`. Legacy `new Predis\Client()` connects to `127.0.0.1:6379`, so Redis has to share the app's network namespace. |
 | `mysql` | MySQL 8. An init script creates the three schemas from `database/schema/*.sql`, then loads `tests/fixtures/catalog` and `tests/fixtures/seed`. Healthcheck-gated. |
 | `giveaway-stub` | PHP built-in server that appends each request (method, query, body) to a log file on a shared volume. The test `config.php` points `$giveaway_url` at it and sets a giveaway window that is always active. |
-| `tests` | PHP CLI with Composer. Runs Pest. Reaches `http://app:8080` and `mysql:3306` by service name, and mounts `public/` and the giveaway log volume to manage file state. |
+| `tests` | PHP CLI with Composer. Runs Pest. Reaches `http://app:8080`, `app:6379` (Redis) and `mysql:3306` by service name, and mounts the `state` volume to reset and inspect file state and logs. |
 
 Local and CI both run: `docker compose -f compose.test.yml up --build --wait && docker compose -f compose.test.yml run --rm tests`.
 
@@ -70,8 +70,8 @@ A `beforeEach` in the shared test case resets state:
 - **Mutable tables:** truncate `hunts` and every child table, `users`, `rejections`, and the map and convertible record tables, then reload `tests/fixtures/seed`.
 - **Catalog tables:** the suite records `MAX(id)` per catalog table once at startup. Each test deletes rows above it, which removes any catalog rows intake auto-created.
 - **Redis:** `FLUSHDB`.
-- **JSON state:** delete `public/tracker.json`, `public/rejections.json` and `public/errors.json`. Tests that need existing content write a seed version first.
-- **Giveaway log:** truncate.
+- **JSON state:** delete `/state/{tracker,rejections,errors}.json` (the targets of the `public/` symlinks). Tests that need existing content write a seed version first.
+- **Giveaway log and PHP error log:** truncate both. Tests can assert on logged messages, which is the only way to tell masked failure paths apart.
 
 **Time:** containers share the host clock. Tests build timestamps as `time() + offset` and test boundaries a few seconds either side of each limit, never exactly on it:
 - normal hunts: ±30 s
