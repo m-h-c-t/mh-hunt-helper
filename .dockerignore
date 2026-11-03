@@ -1,0 +1,13 @@
+.git
+.env
+.superpowers
+vendor
+DB/data
+node_modules
+public/config.php
+public/check-ban.php
+public/versions.txt
+public/countdown-settings.php
+public/tracker.json
+public/rejections.json
+public/errors.json

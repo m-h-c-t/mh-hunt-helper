@@ -18,3 +18,4 @@ errors.json
 countdown-settings.php
 versions.txt
 /vendor
+/.phpunit.cache

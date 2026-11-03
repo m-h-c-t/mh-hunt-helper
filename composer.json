@@ -2,5 +2,20 @@
     "require": {
         "predis/predis": "^3.0",
         "ramsey/uuid": "^4.2"
+    },
+    "require-dev": {
+        "pestphp/pest": "^4.0",
+        "guzzlehttp/guzzle": "^7.0",
+        "spatie/pest-plugin-snapshots": "^2.0"
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
     }
 }

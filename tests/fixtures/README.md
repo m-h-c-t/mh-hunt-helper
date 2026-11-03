@@ -39,4 +39,4 @@ Regenerating changes the snapshot tests' data, so update the snapshots in the sa
 | `mhhunthelper.rh_hints` | `'seeded hint text'` → Gnawnian Express Station | an already-confirmed RH hint |
 | `mhmapspotter.map_records` / `map_mice` | map 1000 (first map type, 2 mice), user 1 | a map that already exists, for the duplicate check |
 
-New catalog rows that tests create use IDs `>= 900000`. The test stack removes them before every test, along with anything above the loaded baseline.
+New catalog rows that tests create use IDs `>= 90000000` (production game IDs already exceed 2,600,000). The test stack removes them before every test, along with anything above the loaded baseline.
