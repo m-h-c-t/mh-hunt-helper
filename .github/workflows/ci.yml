@@ -1,0 +1,47 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.5'
+          coverage: none
+      - name: php -l every tracked PHP file
+        run: git ls-files -z '*.php' | xargs -0 -n1 php -d display_errors=stderr -l > /dev/null
+
+  contract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # The tests container runs as www-data (uid 33) against the bind-mounted checkout.
+      - name: Make the checkout writable for the tests container
+        run: chmod -R a+rwX "$GITHUB_WORKSPACE"
+      - name: Start the test stack
+        run: docker compose -f compose.test.yml up --build --wait app mysql redis giveaway-stub
+      - name: Run the contract suite
+        # Missing snapshots must fail, not be silently created (they surface as "incomplete").
+        run: >-
+          docker compose -f compose.test.yml run --rm -e CREATE_SNAPSHOTS=false tests
+          sh -c "composer install --no-interaction --no-progress && vendor/bin/pest --fail-on-incomplete"
+      - name: Collect legacy app state and logs
+        if: failure()
+        run: |
+          mkdir -p state-dump
+          docker compose -f compose.test.yml cp app:/state/. state-dump/ || true
+          docker compose -f compose.test.yml logs --no-color > state-dump/compose.log 2>&1 || true
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: contract-state
+          path: state-dump
