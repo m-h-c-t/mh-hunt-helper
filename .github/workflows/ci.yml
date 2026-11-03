@@ -42,9 +42,9 @@ jobs:
       - name: Start the test stack
         run: docker compose -f compose.test.yml up --build --wait app mysql redis giveaway-stub
       - name: Run the contract suite
-        # Missing snapshots must fail, not be silently created (they surface as "incomplete").
+        # Pest creates a missing snapshot and marks the test incomplete; --fail-on-incomplete makes that fail.
         run: >-
-          docker compose -f compose.test.yml run --rm -e CREATE_SNAPSHOTS=false tests
+          docker compose -f compose.test.yml run --rm tests
           sh -c "composer install --no-interaction --no-progress && vendor/bin/pest --fail-on-incomplete"
       - name: Collect legacy app state and logs
         if: failure()

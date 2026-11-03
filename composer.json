@@ -6,7 +6,6 @@
     "require-dev": {
         "pestphp/pest": "^4.0",
         "guzzlehttp/guzzle": "^7.0",
-        "spatie/pest-plugin-snapshots": "^2.0",
         "friendsofphp/php-cs-fixer": "^3"
     },
     "autoload-dev": {

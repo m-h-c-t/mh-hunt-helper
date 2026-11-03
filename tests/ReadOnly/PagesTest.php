@@ -6,6 +6,7 @@
  * fixed content.
  */
 
+use Tests\Support\Db;
 use Tests\Support\Http;
 use Tests\Support\Snapshot;
 use Tests\Support\State;
@@ -16,6 +17,9 @@ beforeEach(function () {
         'date' => '2025-11-03T00:00:00', 'extension_version' => '9999', 'mouse' => 'Brown',
         'pre' => ['location' => 'Meadow', 'stage' => 'Day'], 'post' => ['location' => 'Harbour', 'stage' => ''],
     ]]);
+    // One recorded sighting, as in production; with none, rh-tracker.php crashes (see the test below).
+    Db::pdo('mhhunthelper')->exec("INSERT INTO rh_tracker (date, location_id)
+        SELECT '2025-11-03', id FROM locations WHERE name = 'Living/Twisted Garden'");
 });
 
 it('renders the page', function (string $path, array $query, array $replace = []) {
@@ -50,3 +54,16 @@ it('renders the page', function (string $path, array $query, array $replace = []
     'contributors' => ['/contributors.php', []],
     'donations' => ['/donations.php', []],
 ]);
+
+it('crashes rh-tracker with a division by zero when no sighting is recorded', function () {
+    Db::pdo('mhhunthelper')->exec('DELETE FROM rh_tracker');
+
+    $r = Http::get('/rh-tracker.php', [], []);
+
+    // characterizes: percentages divide by the rh_tracker row count while aggr_rh_locations has rows.
+    // The status (200 vs 500) depends on whether output passed output_buffering before the fatal, so it isn't pinned.
+    expect(State::errorLog())->toContain('Uncaught DivisionByZeroError: Division by zero')
+        ->and(body($r))->not->toContain('</html>');
+
+    State::reset(); // clears the expected fatal so the read-only fatal guard (tests/Pest.php) passes
+});

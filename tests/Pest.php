@@ -10,6 +10,10 @@ const MASKED_SUCCESS = '{"status":"success","message":"Thanks for the hunt info!
 
 pest()->beforeEach(fn() => State::reset())->in('Intake', 'ReadOnly');
 
+// A read-only page that dies mid-render can still return 200 with a truncated body (output already flushed),
+// and display_errors is Off, so the snapshot alone cannot tell. Fail any read-only test that logged a fatal.
+pest()->afterEach(fn() => expect(State::errorLog())->not->toContain('PHP Fatal error'))->in('ReadOnly');
+
 /** The full response body as a string. */
 function body(Psr\Http\Message\ResponseInterface $response): string
 {
