@@ -63,6 +63,13 @@ final class State
         file_put_contents(self::path("$name.json"), json_encode($data));
     }
 
+    /** Write arbitrary bytes (e.g. corrupt JSON) to a legacy JSON state file. */
+    public static function writeRaw(string $name, string $contents): void
+    {
+        self::assertJsonName($name);
+        file_put_contents(self::path("$name.json"), $contents);
+    }
+
     public static function readJson(string $name): ?array
     {
         self::assertJsonName($name);
