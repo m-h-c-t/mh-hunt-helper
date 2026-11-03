@@ -1,0 +1,139 @@
+HTTP 200
+Content-Type: text/html; charset=UTF-8
+
+<html lang="en">
+<head>
+    <title>MHCT Contributors</title>
+    <meta name="wot-verification" content="91f659cc74820ead4528"/>
+    <meta charset="utf-8">
+    <base href="/">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta property="og:title" content="MHCT MouseHunt Tools" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.mhct.win" />
+    <meta property="og:description" content="Tools to help with the MouseHunt game." />
+    <meta property="og:image" content="https://www.mhct.win/images/fb_image.jpg" />
+
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/css/bootstrap.min.css" integrity="sha512-Dop/vW3iOtayerlYAqCgkVr2aTr2ErwwTYOvRFUpzl2VhCMJyjQF0Q9TjUXIo6JhuM/3i0vVEt2e/7QQmnHQqw==" crossorigin="anonymous" />
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js" integrity="sha512-bLT0Qm9VnAYZDflyKcBaQ2gg0hSYNQrJ8RilYldYQ1FxQYoCLtUjuuRuZo+fjqhx/qtq/1itJ0C2ejDxltZVFg==" crossorigin="anonymous"></script>
+
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js" integrity="sha512-uto9mlQzrs59VwILcLiRYeLKPPbS/bT71da/OEBYEwcdNUk8jYIy+D176RYoop1Da+f9mvkYrmj5MCLZWEtQuA==" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/js/bootstrap.min.js" integrity="sha512-oBTprMeNEKCnqfuqKd6sbvFzmFQtlXS3e0C/RGFV0hD6QzhHV+ODfaQbAlmY6/q0ubbwlAM/nCJjkrgA3waLzg==" crossorigin="anonymous"></script>
+
+    
+        </head>
+<body style="text-align: center;" class="text-center">
+    <!-- Jumbotron -->
+    <div class="jumbotron">
+        <h1>
+            MHCT Contributors        </h1>
+         <a href="/" class="clickable"><span class="glyphicon glyphicon-chevron-left"></span> Main Page</a>    </div>
+    <div class="container">
+<div class="container">
+    <h3>Special thanks to all the contributors and sponsors. We could not have made it without you.<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="red" class="bi bi-balloon-heart-fill" viewBox="0 0 16 16">
+    <path fill-rule="evenodd" d="M8.49 10.92C19.412 3.382 11.28-2.387 8 .986 4.719-2.387-3.413 3.382 7.51 10.92l-.234.468a.25.25 0 1 0 .448.224l.04-.08c.009.17.024.315.051.45.068.344.208.622.448 1.102l.013.028c.212.422.182.85.05 1.246-.135.402-.366.751-.534 1.003a.25.25 0 0 0 .416.278l.004-.007c.166-.248.431-.646.588-1.115.16-.479.212-1.051-.076-1.629-.258-.515-.365-.732-.419-1.004a2.376 2.376 0 0 1-.037-.289l.008.017a.25.25 0 1 0 .448-.224l-.235-.468ZM6.726 1.269c-1.167-.61-2.8-.142-3.454 1.135-.237.463-.36 1.08-.202 1.85.055.27.467.197.527-.071.285-1.256 1.177-2.462 2.989-2.528.234-.008.348-.278.14-.386Z"/>
+    </svg></h3>
+    <p class="muted">(In no particular order. Please message me on Discord if you would like to be added/updated/removed. My memory is not great, and if I missed you, it was not on purpose.)</p>
+</div>
+<div class="container-fluid">
+    <div class="col-md-12" style="height:500px;" id="my_canvas"></div>
+    <script type="text/javascript" src="scripts/wordcloud2.js"></script>
+    <script type="text/javascript">WordCloud(document.getElementById('my_canvas'), {
+        shrinkToFit: true,
+        minSize: 12,
+        // origin: [500, 0],
+        clearCanvas: true,
+        gridSize: 15,
+        weightFactor: 4,
+        color: 'random-dark',
+        // hover: window.drawBox,
+        fontFamily: 'Finger Paint, cursive, sans-serif',
+        rotateRatio: 0,
+        // rotationSteps: 2,
+        // drawOutOfBound: true,
+        // shape: 'cardioid',
+        list: [
+            ['Aardwolf', 10],
+            ['Asterios', 10],
+            ['BT', 10],
+            ['Bavovanachte', 10],
+            ['bradp', 10],
+            ['CBS', 10],
+            ['CC Cat', 10],
+            ['Chad', 10],
+            ['Chromatical', 10],
+            ['Coding-Hen', 10],
+            ['Cube', 10],
+            ['Groupsky', 10],
+            ['Haoala', 10],
+            ['Hazado', 10],
+            ['in59te', 10],
+            ['Jack', 10],
+            ['Jeanie', 10],
+            ['Jemsterr', 10],
+            ['Kuh', 10],
+            ['Larry the Friendly Knight', 10],
+            ['Leppy', 10],
+            ['Limerencee', 10],
+            ['Michele', 10],
+            ['Ms. Crizzly', 10],
+            ['Mistborn94', 10],
+            ['Mooreb0314', 10],
+            ['Neb', 10],
+            ['Nick (Horntracker)', 10],
+            ['Oxyride', 10],
+            ['PersonalPalimpsest', 10],
+            ['Plasmoidia', 10],
+            ['PotatoSalad', 10],
+            ['Program', 10],
+            ['Renette', 10],
+            ['Ryonn', 10],
+            ['Selianth', 10],
+            ['Silvermane', 10],
+            ['Sophie', 10],
+            ['Soya', 10],
+            ['Squirrely', 10],
+            ['StijnJacobsPXL', 10],
+            ['Tehhowch', 10],
+            ['Tsitu', 10],
+            ['w0en', 10],
+            ['Warden Slayer', 10],
+            ['Wynaut', 10],
+            ['Xalca', 10],
+            ['Wei', 10],
+            ['Xellis', 10],
+            ['YellowGreen', 10],
+        ]
+    } );</script>
+</div>
+<br/>
+    <p class="text-center">For more info, copy of the data, or if you want to help with data gathering, please look <a href="/">here</a>.
+    <br/>Or click <a href="donations.php">here</a> to show your support through a donation.</p>
+  </div></br>
+<div id="loader" class="loader"></div>
+<noscript id="deferred-styles">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.css" integrity="sha512-aOG0c6nPNzGk+5zjwyJaoRUgCdOrfSDhmMID2u4+OIslr0GjpLKo7Xm0Ao3xmpM4T8AmIouRkqwj1nrdVsLKEQ==" crossorigin="anonymous" />
+
+    
+    <link rel="stylesheet" type="text/css" href="styles/common.css">
+</noscript>
+<script>
+  var loadDeferredStyles = function() {
+    var addStylesNode = document.getElementById("deferred-styles");
+    var replacement = document.createElement("div");
+    replacement.innerHTML = addStylesNode.textContent;
+    document.body.appendChild(replacement)
+    addStylesNode.parentElement.removeChild(addStylesNode);
+  };
+  var raf = requestAnimationFrame || mozRequestAnimationFrame ||
+      webkitRequestAnimationFrame || msRequestAnimationFrame;
+  if (raf) raf(function() { window.setTimeout(loadDeferredStyles, 0); });
+  else window.addEventListener('load', loadDeferredStyles);
+</script>
+</body>
+</html>
