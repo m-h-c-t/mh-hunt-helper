@@ -10,7 +10,7 @@ Facts about the three MHCT databases that later migration phases depend on. Ever
 | `database/schema/maps-schema.sql` | `mhmapspotter` | **production**, `mysqldump` via DBeaver | 2026-11-03 |
 | `database/schema/convertibles-schema.sql` | `mhconverter` | **production**, `mysqldump` via DBeaver | 2026-11-03 |
 
-These files are the **canonical baseline**. The production MySQL server version is **Unknown**: run `SELECT VERSION();` against production to record it. Line endings were normalized to LF after export.
+These files are the **canonical baseline**. Production runs **MySQL 8.0.45** (`8.0.45-0ubuntu0.22.04.1`, from the headers of the public backups at backups.mhct.win, which are dumped from production). The test stack uses `mysql:8.0` to match. Line endings were normalized to LF after export.
 
 To re-export, use the script (or DBeaver's *Dump database* with the same options: no data, routines, events, triggers, remove DEFINER, single transaction):
 
