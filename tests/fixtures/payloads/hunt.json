@@ -1,0 +1,24 @@
+{
+    "entry_id": "123456789",
+    "entry_timestamp": "0",
+    "location": { "id": "18", "name": "Meadow" },
+    "shield": "true",
+    "total_power": "3200",
+    "total_luck": "12",
+    "attraction_bonus": "15",
+    "trap": { "id": "61", "name": "Mouse Trebuchet" },
+    "base": { "id": "17", "name": "Aqua" },
+    "cheese": { "id": "80", "name": "Brie" },
+    "charm": { "id": "399", "name": "Attraction" },
+    "caught": "1",
+    "attracted": "1",
+    "mouse": "Brown",
+    "auras": ["MiniEventFestiveAura"],
+    "stage": "Day",
+    "hunt_details": { "hunt_count": "1", "is_lucky_catch": "false", "has_hourglass": "false" },
+    "loot": [
+        { "id": "80", "name": "Brie Cheese", "amount": "2", "lucky": "false", "plural_name": "Brie Cheese" }
+    ],
+    "hunter_id_hash": "hash-alice",
+    "extension_version": "9999"
+}

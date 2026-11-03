@@ -94,7 +94,7 @@ Whoever administers production can answer all three.
 
 1. **Hosting:** see section 5.
 2. **External readers of `tracker.json`, `rejections.json`, `errors.json`, `searchByItem.php`:** **Unknown.** `searchByItem.php` is known to be used by markethunt and tsitu's tools. Readers of the JSON files can be found from the production access logs.
-3. **Does the extension depend on empty-body or masked responses?** **Unknown.** Check `m-h-c-t/mh-helper-extension` for how it handles intake responses.
+3. **Does the extension depend on empty-body or masked responses?** Partly answered from the extension source (`api.service.ts`, `submission.service.ts` at `5659d42`). It parses every response as `{status, message}` and shows it as a flash message; an empty body fails the parse and shows nothing; a non-200/204 status is logged as an error. So today users always see "Thanks for the hunt info!" or nothing. Unmasking real statuses would start showing users error and warning flashes, which is a UX decision to make alongside an extension release. Whether any *other* client depends on the masking is **Unknown**.
 4. **Production `check-ban.php`:** **Unknown.** It's gitignored. The test stack uses `check-ban.php.example`, which defines a no-op `recordOffenders()` and bans nobody, so no ban behaviour is characterized.
 5. **Unique keys:** answered, see section 2. `hunts (user_id, entry_id, timestamp)` is UNIQUE in production.
 6. **Does the giveaway service handle duplicate notifications?** **Unknown.** Its operator can answer.

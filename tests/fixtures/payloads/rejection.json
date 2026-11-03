@@ -1,0 +1,7 @@
+{
+    "pre": { "location": "Meadow", "stage": "Day", "mouse": "Brown" },
+    "post": { "location": "Harbour", "stage": "", "mouse": "Brown" },
+    "entry_timestamp": "0",
+    "hunter_id_hash": "hash-alice",
+    "extension_version": "9999"
+}

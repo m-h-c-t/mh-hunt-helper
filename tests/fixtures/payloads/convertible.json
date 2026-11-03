@@ -1,0 +1,11 @@
+{
+    "convertible": { "id": "3046", "name": "Sky Pirate Treasure Chest", "quantity": "1" },
+    "items": [
+        { "id": "431", "name": "Gold", "quantity": "5000" },
+        { "id": "1639", "name": "Rift Cherries", "quantity": "3" }
+    ],
+    "asset_package_hash": "1762185600000",
+    "entry_timestamp": "0",
+    "hunter_id_hash": "hash-alice",
+    "extension_version": "9999"
+}

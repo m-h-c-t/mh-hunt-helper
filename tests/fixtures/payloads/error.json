@@ -1,0 +1,8 @@
+{
+    "url": "https://www.mousehuntgame.com/managers/ajax/turns/activeturn.php",
+    "issues": "[{\"code\":\"invalid_type\",\"expected\":\"string\",\"path\":[\"user\",\"environment_name\"],\"message\":\"Invalid input\"}]",
+    "context": "{\"location\":\"Meadow\"}",
+    "entry_timestamp": "0",
+    "hunter_id_hash": "hash-alice",
+    "extension_version": "9999"
+}

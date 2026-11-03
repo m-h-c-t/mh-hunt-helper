@@ -1,0 +1,8 @@
+{
+    "mice": { "101": "Brown", "102": "Dwarf", "103": "White" },
+    "id": "2000",
+    "name": "Elite Map",
+    "entry_timestamp": "0",
+    "hunter_id_hash": "hash-alice",
+    "extension_version": "9999"
+}
