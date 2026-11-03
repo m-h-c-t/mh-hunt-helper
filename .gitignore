@@ -19,3 +19,4 @@ countdown-settings.php
 versions.txt
 /vendor
 /.phpunit.cache
+/.php-cs-fixer.cache
