@@ -1,4 +1,5 @@
 -- Synthetic seed rows for the contract tests (see mhhunthelper.sql for the conventions).
+SET NAMES utf8mb4;
 USE mhmapspotter;
 
 -- Map 1000 is already recorded by user 1, so map_intake.php must treat a resubmission as a duplicate.

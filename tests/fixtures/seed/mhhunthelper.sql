@@ -1,6 +1,7 @@
 -- Synthetic, hand-written seed rows for the contract tests. Loaded after tests/fixtures/catalog.
 -- Re-applied before every test by Tests\Support\State::reset(), so every statement must be idempotent
 -- against freshly truncated tables. No real hunter data.
+SET NAMES utf8mb4;
 USE mhhunthelper;
 
 -- Users. Readable hashes so test failures are easy to follow.

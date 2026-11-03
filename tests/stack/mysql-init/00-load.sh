@@ -1,7 +1,7 @@
 #!/bin/bash
 # Runs once when the test MySQL container initializes: production schema, then public catalog, then seeds.
 set -euo pipefail
-m() { mysql -uroot -p"$MYSQL_ROOT_PASSWORD" "$@"; }
+m() { mysql --default-character-set=utf8mb4 -uroot -p"$MYSQL_ROOT_PASSWORD" "$@"; }
 
 for s in hunts maps convertibles; do m < "/fixtures/schema/$s-schema.sql"; done
 for s in mhhunthelper mhmapspotter mhconverter; do
