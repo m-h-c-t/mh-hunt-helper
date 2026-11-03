@@ -1,6 +1,18 @@
-# Shell scripts and SQL run inside Linux containers: keep LF regardless of core.autocrlf.
-*.sh  text eol=lf
-*.sql text eol=lf
+# Everything the app serves, or the test stack bakes into containers, is LF regardless of core.autocrlf:
+# the contract snapshots compare response bytes, and a CRLF working tree would leak \r into them.
+*.php        text eol=lf
+*.html       text eol=lf
+*.js         text eol=lf
+*.css        text eol=lf
+*.json       text eol=lf
+*.txt        text eol=lf
+*.ini        text eol=lf
+*.sh         text eol=lf
+*.sql        text eol=lf
+*.yml        text eol=lf
+*.dockerfile text eol=lf
+*.example    text eol=lf
+.htaccess    text eol=lf
 
 # Golden files compared byte-for-byte: never convert line endings.
 tests/.pest/snapshots/** -text

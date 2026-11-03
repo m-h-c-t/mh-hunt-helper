@@ -1,13 +1,17 @@
-.git
-.env
-.superpowers
-vendor
-DB/data
-node_modules
+# Allowlist: the test app image gets only what it serves, never local config, keys, dumps or caches.
+*
+!public
+!composer.json
+!composer.lock
+!tests/stack
+
+# Gitignored files under public/ (local/production config and state) stay out too.
 public/config.php
 public/check-ban.php
 public/versions.txt
 public/countdown-settings.php
+public/ga.php
 public/tracker.json
 public/rejections.json
 public/errors.json
+public/banned.json
