@@ -8,7 +8,7 @@ use Tests\Support\State;
  */
 const MASKED_SUCCESS = '{"status":"success","message":"Thanks for the hunt info!"}';
 
-pest()->beforeEach(fn () => State::reset())->in('Intake', 'ReadOnly');
+pest()->beforeEach(fn() => State::reset())->in('Intake', 'ReadOnly');
 
 /** The full response body as a string. */
 function body(Psr\Http\Message\ResponseInterface $response): string

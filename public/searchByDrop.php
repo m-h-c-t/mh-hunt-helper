@@ -9,7 +9,8 @@ if (isset($_REQUEST['items']) && !empty(trim($_REQUEST['items']))) {
     main();
 }
 
-function main() {
+function main()
+{
     global $pdo, $results;
 
     connectMHHH();
@@ -20,17 +21,20 @@ function main() {
     $results = formResultsArray($db_results, $items);
 }
 
-function clean($item) {
+function clean($item)
+{
     $item = trim($item);
     return $item;
 }
 
-function connectMHHH() {
+function connectMHHH()
+{
     global $pdo, $servername, $dbname, $username, $password, $port;
     require_once "db-connect.php";
 }
 
-function queryDatabase($items) {
+function queryDatabase($items)
+{
     global $results;
     $placeholders = implode(',', array_fill(0, count($items), '?'));
 
@@ -62,7 +66,8 @@ ORDER BY drop_rate DESC";
     return $query->fetchAll(PDO::FETCH_ASSOC);
 }
 
-function formResultsArray($db_results, $original_items) {
+function formResultsArray($db_results, $original_items)
+{
     $results['found']['items'] = [];
     foreach ($db_results as $row) {
         $results['found']['items'][$row['item_id']] = $row['item'];
@@ -94,10 +99,12 @@ function formResultsArray($db_results, $original_items) {
     return $results;
 }
 
-function cmpLocationitemsCount($a, $b) {
+function cmpLocationitemsCount($a, $b)
+{
     return $b['items_count'] <=> $a['items_count'];
 }
 
-function cmpStageitemsCount($a, $b) {
+function cmpStageitemsCount($a, $b)
+{
     return $b['items'] <=> $a['items'];
 }

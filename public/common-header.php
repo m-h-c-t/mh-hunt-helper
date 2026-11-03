@@ -33,14 +33,18 @@
         <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.5.0/jszip.min.js" integrity="sha512-y3o0Z5TJF1UsKjs/jS2CDkeHN538bWsftxO9nctODL5W40nyXIbs0Pgyu7//icrQY9m6475gLaVr39i/uh/nLA==" crossorigin="anonymous"></script>
     <?php } ?>
 
-    <?php if (isset($js)) { echo "<script defer src=\"$js\"></script>"; } ?>
-    <?php if (isset($css)) { echo "<link rel=\"stylesheet\" type=\"text/css\" href=\"$css\">"; } ?>
+    <?php if (isset($js)) {
+        echo "<script defer src=\"$js\"></script>";
+    } ?>
+    <?php if (isset($css)) {
+        echo "<link rel=\"stylesheet\" type=\"text/css\" href=\"$css\">";
+    } ?>
 </head>
 <body style="text-align: center;" class="text-center">
     <!-- Jumbotron -->
     <div class="jumbotron">
         <h1>
-            <?php echo isset( $is_home ) && $is_home ? 'MouseHunt <span>C</span><span>o</span><span>m</span><span>m</span><span>u</span><span>n</span><span>i</span><span>t</span><span>y</span> Tools' : $title; ?>
+            <?php echo isset($is_home) && $is_home ? 'MouseHunt <span>C</span><span>o</span><span>m</span><span>m</span><span>u</span><span>n</span><span>i</span><span>t</span><span>y</span> Tools' : $title; ?>
         </h1>
         <?php if (!isset($hide_home_link)) { ?> <a href="/" class="clickable"><span class="glyphicon glyphicon-chevron-left"></span> Main Page</a><?php } ?>
     </div>

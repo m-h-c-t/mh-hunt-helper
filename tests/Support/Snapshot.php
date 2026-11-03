@@ -25,7 +25,7 @@ final class Snapshot
                 // nginx in the test stack adds its own Accept-Encoding token; it is not the app's contract.
                 $values = array_values(array_filter(
                     array_map('trim', explode(',', implode(',', $values))),
-                    fn ($v) => $v !== '' && strcasecmp($v, 'Accept-Encoding') !== 0,
+                    fn($v) => $v !== '' && strcasecmp($v, 'Accept-Encoding') !== 0,
                 ));
             }
             if ($values !== []) {

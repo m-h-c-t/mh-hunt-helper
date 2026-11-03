@@ -9,7 +9,7 @@ if (!defined('not_direct_access') && isset($_SERVER['REQUEST_METHOD']) && $_SERV
 }
 
 if (!defined('not_direct_access') && !empty($_POST['hint']) && !empty($_REQUEST['hunter_id_hash'])) {
-    define('not_direct_access', TRUE);
+    define('not_direct_access', true);
     require_once "check-cors.php";
     require_once "uuid.php";
     require_once "check-ban.php";
@@ -31,7 +31,8 @@ if (!empty($_POST['rh_environment']) && !empty($user_id)) {
 
 // ------ RH FUNCTIONS -----
 
-function recordRelicHunterFromHint($hint) {
+function recordRelicHunterFromHint($hint)
+{
     global $pdo;
 
     $entryTimestamp = (int) $_POST['entry_timestamp'];
@@ -106,7 +107,8 @@ function recordRelicHunterFromHint($hint) {
     recordRelicHunterInDB($location, $entryTimestamp);
 }
 
-function recordRelicHunter() {
+function recordRelicHunter()
+{
     if (empty($_POST['entry_timestamp']) || !is_numeric($_POST['entry_timestamp'])) {
         error_log("RH Submission bad or missing timestamp.");
         return;
@@ -116,7 +118,8 @@ function recordRelicHunter() {
     recordRelicHunterInDB($location, $_POST['entry_timestamp']);
 }
 
-function recordRelicHunterInDB($location, $entryTimestamp) {
+function recordRelicHunterInDB($location, $entryTimestamp)
+{
     global $pdo;
     $query = $pdo->prepare('
         INSERT INTO rh_tracker(`date`, location_id)
@@ -126,14 +129,15 @@ function recordRelicHunterInDB($location, $entryTimestamp) {
     $query->execute([gmdate("Y-m-d", $entryTimestamp), $location]);
 }
 
-function recordRelicHunterInFile($location, $entryTimestamp) {
+function recordRelicHunterInFile($location, $entryTimestamp)
+{
     $file_name = 'tracker.json';
 
     $data = file_get_contents($file_name);
 
     if (!empty($data)) {
         $data = json_decode($data);
-        if (empty($data->rh) || $data->rh->last_seen > $entryTimestamp ) {
+        if (empty($data->rh) || $data->rh->last_seen > $entryTimestamp) {
             return;
         }
         $data->rh->location = $location;
@@ -142,15 +146,16 @@ function recordRelicHunterInFile($location, $entryTimestamp) {
         $data = [
             "rh" => [
                 "location" => $location,
-                "last_seen" => $entryTimestamp
-            ]
+                "last_seen" => $entryTimestamp,
+            ],
         ];
     }
 
     file_put_contents($file_name, json_encode($data));
 }
 
-function getAliasLocationName($input) {
+function getAliasLocationName($input)
+{
     switch ($input) {
         case 'Living Garden':
         case 'Twisted Garden':

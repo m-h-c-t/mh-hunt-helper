@@ -12,8 +12,7 @@ if (!empty($code_names_only)) {
     $filters_query = $pdo->prepare($filters_query);
     $filters_query->execute();
     $filters = $filters_query->fetchAll(PDO::FETCH_COLUMN, 0);
-}
-else {
+} else {
     $filters_query = 'SELECT * FROM filters ORDER BY sort';
     $filters_query = $pdo->prepare($filters_query);
     $filters_query->execute();

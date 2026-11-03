@@ -1,6 +1,6 @@
 <?php
 
-define('not_direct_access', TRUE);
+define('not_direct_access', true);
 require_once "check-cors.php";
 require_once "uuid.php";
 require_once "check-ban.php";
@@ -10,7 +10,7 @@ require_once "check-version.php";
 require_once "db-connect.php";
 require_once "send_response.php";
 
-foreach(['pre', 'post', 'hunter_id_hash', 'entry_timestamp', 'extension_version'] as $field) {
+foreach (['pre', 'post', 'hunter_id_hash', 'entry_timestamp', 'extension_version'] as $field) {
     if (empty($_POST[$field])) {
         error_log("Missing $field in rejection_intake.");
         sendResponse('error', "Missing $field in rejection_intake.");
@@ -21,7 +21,8 @@ recordRejectionsInFile();
 recordRejectionsInDB();
 sendResponse('success', "Thanks for the hunt info!");
 
-function recordRejectionsInFile($limit = 250) {
+function recordRejectionsInFile($limit = 250)
+{
     $timestamp = $_POST['entry_timestamp'];
     $pre = $_POST['pre'];
     $post = $_POST['post'];
@@ -53,32 +54,32 @@ function recordRejectionsInFile($limit = 250) {
     file_put_contents($file_name, json_encode($data));
 }
 
-function getEnvironmentData($rejectionData) {
+function getEnvironmentData($rejectionData)
+{
     return [
         'location' => $rejectionData['location'],
         'stage' => array_key_exists('stage', $rejectionData) ? $rejectionData['stage'] : '',
     ];
 }
 
-function recordRejectionsInDB() {
+function recordRejectionsInDB()
+{
     global $pdo;
 
     // Get location ids
     $query = $pdo->prepare('SELECT id FROM locations WHERE name=?');
-    $query->execute(array($_POST['pre']['location']));
+    $query->execute([$_POST['pre']['location']]);
     $pre_location_id = $query->fetchColumn();
 
     $query = $pdo->prepare('SELECT id FROM locations WHERE name=?');
-    $query->execute(array($_POST['post']['location']));
+    $query->execute([$_POST['post']['location']]);
     $post_location_id = $query->fetchColumn();
 
     $query = $pdo->prepare('INSERT INTO rejections (pre_location_id, post_location_id, extension_version)
         VALUES (:pre_location_id, :post_location_id, :extension_version) ON DUPLICATE KEY UPDATE count=count+1');
-    $query->execute(array(
+    $query->execute([
         'pre_location_id' => $pre_location_id,
         'post_location_id' => $post_location_id,
         'extension_version' => $_POST['extension_version'],
-    ));
+    ]);
 }
-
-?>

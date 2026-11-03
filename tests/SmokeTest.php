@@ -5,7 +5,7 @@ use Tests\Support\Http;
 use Tests\Support\State;
 
 // Same isolation as Intake/ and ReadOnly/ (tests/Pest.php): earlier files may leave rows behind.
-beforeEach(fn () => State::reset());
+beforeEach(fn() => State::reset());
 
 it('serves the home page', function () {
     expect(Http::get('/index.php', [], [])->getStatusCode())->toBe(200);

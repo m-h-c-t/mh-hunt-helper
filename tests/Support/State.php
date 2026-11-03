@@ -87,7 +87,7 @@ final class State
         }
         $lines = array_filter(explode("\n", file_get_contents($path)));
 
-        return array_values(array_map(fn ($line) => json_decode($line, true), $lines));
+        return array_values(array_map(fn($line) => json_decode($line, true), $lines));
     }
 
     /** The legacy app's PHP error log since the last reset. */

@@ -26,8 +26,10 @@ function childCount(string $table, array $where = []): int
 /** Names of the detail types stored for the single hunt. */
 function storedDetailTypes(): array
 {
-    return array_column(Db::rows('mhhunthelper',
-        'SELECT dt.name FROM hunt_details hd JOIN detail_types dt ON dt.id = hd.detail_type_id ORDER BY dt.name'), 'name');
+    return array_column(Db::rows(
+        'mhhunthelper',
+        'SELECT dt.name FROM hunt_details hd JOIN detail_types dt ON dt.id = hd.detail_type_id ORDER BY dt.name',
+    ), 'name');
 }
 
 it('writes stage, loot, details and aura child rows', function () {

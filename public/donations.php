@@ -1,6 +1,6 @@
 <?php
-    $title = "MHCT Donations";
-    require_once "common-header.php";
+$title = "MHCT Donations";
+require_once "common-header.php";
 ?>
 <h3>Thanks again to our sponsors for keeping our servers alive!</h3>
 <h4>If you would like to donate to support the cost of our servers, you may do so here:</h4>

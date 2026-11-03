@@ -1,4 +1,5 @@
 <?php
+
 # Manage Claw Shot City Hunt Details
 # - at_boss (true/false)
 # - poster_type (names)
@@ -11,7 +12,7 @@ if (array_key_exists('at_boss', $_POST['hunt_details']) && array_key_exists('pos
         $poster_name = str_replace("Rare ", "", $poster_name);
     }
     $query = $pdo->prepare('INSERT INTO hd_claw_shot_city (hunt_id, at_boss, poster_type, is_rare_poster) values (?, ?, ?, ?)');
-    $query->execute(array($hunt_id, $_POST['hunt_details']['at_boss'] ? 1 : 0, $poster_name, $poster_rare));
-    $processed_details['at_boss'] = True;
-    $processed_details['poster_type'] = True;
+    $query->execute([$hunt_id, $_POST['hunt_details']['at_boss'] ? 1 : 0, $poster_name, $poster_rare]);
+    $processed_details['at_boss'] = true;
+    $processed_details['poster_type'] = true;
 }

@@ -38,7 +38,7 @@ final class Db
 
     public static function insert(string $schema, string $table, array $row): int
     {
-        $columns = implode(', ', array_map(fn ($c) => "`$c`", array_keys($row)));
+        $columns = implode(', ', array_map(fn($c) => "`$c`", array_keys($row)));
         $marks = implode(', ', array_fill(0, count($row), '?'));
         self::pdo($schema)->prepare("INSERT INTO `$table` ($columns) VALUES ($marks)")->execute(array_values($row));
 

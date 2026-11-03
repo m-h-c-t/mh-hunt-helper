@@ -3,7 +3,7 @@
 use Tests\Support\Http;
 use Tests\Support\State;
 
-$uuidRequest = fn () => ['entry_timestamp' => (string) time(), 'hunter_id_hash' => 'hash-alice'];
+$uuidRequest = fn() => ['entry_timestamp' => (string) time(), 'hunter_id_hash' => 'hash-alice'];
 
 it('dies silently for a non-whitelisted origin', function () use ($uuidRequest) {
     $r = Http::post('/uuid.php', $uuidRequest(), ['Origin' => 'https://evil.example']);

@@ -1,9 +1,9 @@
 <?php
-    $title = "MHCT Converter";
-    // $css = "styles/loot.css";
-    $js = "scripts/converter.js";
-    $load_datatable_libraries = true;
-    require_once "common-header.php";
+$title = "MHCT Converter";
+// $css = "styles/loot.css";
+$js = "scripts/converter.js";
+$load_datatable_libraries = true;
+require_once "common-header.php";
 ?>
 
         <input id="item_type" type="hidden" value="convertible">

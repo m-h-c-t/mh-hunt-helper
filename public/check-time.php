@@ -4,7 +4,7 @@ require_once "check-direct-access.php";
 require_once "send_response.php";
 
 // Time check
-if (empty($_POST['entry_timestamp']) || !is_numeric($_POST['entry_timestamp'])){
+if (empty($_POST['entry_timestamp']) || !is_numeric($_POST['entry_timestamp'])) {
     error_log('USER: ' . $_POST['hunter_id_hash'] . " - Entry timestamp is missing");
     sendResponse('error', "Entry timestamp is missing!");
 }

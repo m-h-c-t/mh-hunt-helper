@@ -7,7 +7,8 @@ if (isset($_REQUEST['mice']) && !empty(trim($_REQUEST['mice']))) {
     main();
 }
 
-function main() {
+function main()
+{
     global $pdo, $results;
 
     connectMHHH();
@@ -18,18 +19,21 @@ function main() {
     $results = formResultsArray($db_results, $mice);
 }
 
-function clean($mouse) {
+function clean($mouse)
+{
     $mouse = trim($mouse);
     $mouse = preg_replace("/\ mouse$/i", "", $mouse);
     return $mouse;
 }
 
-function connectMHHH() {
+function connectMHHH()
+{
     global $pdo, $servername, $dbname, $username, $password, $port;
     require_once "db-connect.php";
 }
 
-function queryDatabase($mice) {
+function queryDatabase($mice)
+{
     global $results;
     $placeholders = implode(',', array_fill(0, count($mice), '?'));
 
@@ -60,7 +64,8 @@ ORDER BY a.rate DESC";
     return $query->fetchAll(PDO::FETCH_ASSOC);
 }
 
-function formResultsArray($db_results, $original_items) {
+function formResultsArray($db_results, $original_items)
+{
     $results['found']['items'] = [];
     foreach ($db_results as $row) {
         $results['found']['items'][$row['mouse_id']] = $row['mouse'];
@@ -69,7 +74,7 @@ function formResultsArray($db_results, $original_items) {
         $results['results'][$row['location_id']]['stages'][$row['stage_id']]['name'] = $row['stage'];
         $results['results'][$row['location_id']]['stages'][$row['stage_id']]['items'][$row['mouse_id']]['name'] = $row['mouse'];
         $results['results'][$row['location_id']]['stages'][$row['stage_id']]['items'][$row['mouse_id']]['cheese'][$row['cheese_id']]['name'] = $row['cheese'];
-        $results['results'][$row['location_id']]['stages'][$row['stage_id']]['items'][$row['mouse_id']]['cheese'][$row['cheese_id']]['rate'] = $row['rate']/100;
+        $results['results'][$row['location_id']]['stages'][$row['stage_id']]['items'][$row['mouse_id']]['cheese'][$row['cheese_id']]['rate'] = $row['rate'] / 100;
         $results['results'][$row['location_id']]['stages'][$row['stage_id']]['items'][$row['mouse_id']]['cheese'][$row['cheese_id']]['total_hunts'] = $row['total_hunts'];
         $results['results'][$row['location_id']]['stages'][$row['stage_id']]['items'][$row['mouse_id']]['cheese'][$row['cheese_id']]['attracted_hunts'] = $row['attracted_hunts'];
     }
@@ -86,10 +91,12 @@ function formResultsArray($db_results, $original_items) {
     return $results;
 }
 
-function cmpLocationMiceCount($a, $b) {
+function cmpLocationMiceCount($a, $b)
+{
     return $b['items_count'] <=> $a['items_count'];
 }
 
-function cmpStageMiceCount($a, $b) {
+function cmpStageMiceCount($a, $b)
+{
     return $b['items'] <=> $a['items'];
 }
