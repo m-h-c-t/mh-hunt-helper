@@ -1,5 +1,6 @@
 <?php
 define('not_direct_access', TRUE);
+define('RESPONSE_INFO_TYPE', 'convertible');
 require_once "send_response.php";
 require_once "check-ban.php";
 require_once "check-cors.php";
