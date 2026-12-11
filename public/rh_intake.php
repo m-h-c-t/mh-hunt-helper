@@ -1,4 +1,5 @@
 <?php
+define('RESPONSE_INFO_TYPE', 'Relic Hunter');
 
 const RH_HINT_CONFIRMATION_COUNT = 5;
 const RH_HINT_CONFIRMATION_WINDOW_HOURS = 24;
@@ -49,7 +50,22 @@ function recordRelicHunterFromHint($hint) {
         $pdo->beginTransaction();
         try {
             $hunterIdHash = $_REQUEST['hunter_id_hash'];
-            $cutoffTimestamp = $entryTimestamp - RH_HINT_CONFIRMATION_WINDOW_HOURS * 60 * 60;
+            $windowSeconds = RH_HINT_CONFIRMATION_WINDOW_HOURS * 60 * 60;
+            $cutoffTimestamp = $entryTimestamp - $windowSeconds;
+
+            // A hunter may only submit a given hint once per confirmation window
+            $query = $pdo->prepare('
+                SELECT 1
+                FROM rh_hint_submissions
+                WHERE hint = ?
+                AND hunter_id_hash = ?
+                AND entry_timestamp BETWEEN ? AND ?
+                LIMIT 1;');
+            $query->execute([$hint, $hunterIdHash, $cutoffTimestamp, $entryTimestamp + $windowSeconds]);
+            if ($query->fetchColumn()) {
+                $pdo->commit();
+                return;
+            }
 
             $query = $pdo->prepare('
                 INSERT INTO rh_hint_submissions (hint, hunter_id_hash, entry_timestamp)
