@@ -8,7 +8,7 @@ use Tests\Support\State;
 beforeEach(fn() => State::reset());
 
 it('serves the home page', function () {
-    expect(Http::get('/index.php', [], [])->getStatusCode())->toBe(418);
+    expect(Http::get('/index.php', [], [])->getStatusCode())->toBe(200);
 });
 
 it('can reach all three schemas', function () {
