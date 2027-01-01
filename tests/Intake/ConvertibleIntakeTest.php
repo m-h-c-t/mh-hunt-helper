@@ -24,7 +24,7 @@ it('records an entry with one row per item', function () {
     $r = Intake::post('/convertible_intake.php', convertible());
 
     $rows = Db::rows('mhconverter', 'SELECT convertible_id, convertible_quantity, item_id, item_quantity FROM convertible_item ORDER BY item_id');
-    expect(body($r))->toBe(MASKED_SUCCESS)
+    expect(body($r))->toBe(MASKED_SUCCESS_CONVERTIBLE)
         ->and(Db::count('mhconverter', 'entries', ['user_id' => 1, 'asset_hash' => '1762185600000', 'extension_version' => 9999]))->toBe(1)
         ->and($rows)->toBe([
             ['convertible_id' => 3046, 'convertible_quantity' => 1, 'item_id' => 431, 'item_quantity' => 5000],
@@ -80,6 +80,6 @@ it('dies silently on non-numeric convertible id or quantity', function (string $
 it('masks a bad extension version', function () {
     $r = Intake::post('/convertible_intake.php', convertible()->set('extension_version', '1'));
 
-    expect(body($r))->toBe(MASKED_SUCCESS)
+    expect(body($r))->toBe(MASKED_SUCCESS_CONVERTIBLE)
         ->and(entries())->toBe(0);
 });

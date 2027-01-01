@@ -38,7 +38,7 @@ function postHintFrom(array $hunters, string $hint): void
 it('applies a known hint immediately', function () {
     $r = Intake::post('/rh_intake.php', rhHint());
 
-    expect(body($r))->toBe(MASKED_SUCCESS)
+    expect(body($r))->toBe(MASKED_SUCCESS_RH)
         ->and(todaysTracker())->toBe(locationId('Gnawnian Express Station'))
         ->and(State::readJson('tracker')['rh']['location'])->toBe('Gnawnian Express Station')
         ->and(Db::count('mhhunthelper', 'rh_hint_submissions'))->toBe(0);
@@ -53,12 +53,28 @@ it('records but does not confirm a hint with fewer than 5 hunters', function () 
         ->and(State::readJson('tracker'))->toBeNull();
 });
 
-it('does not count the same hunter twice', function () {
+it('records the same hunter only once per hint', function () {
     postHintFrom(array_fill(0, 5, 'hash-rh1'), 'new hint');
 
-    expect(Db::count('mhhunthelper', 'rh_hint_submissions', ['hint' => 'new hint']))->toBe(5)
+    expect(Db::count('mhhunthelper', 'rh_hint_submissions', ['hint' => 'new hint']))->toBe(1)
         ->and(Db::count('mhhunthelper', 'rh_hints', ['hint' => 'new hint']))->toBe(0);
 });
+
+it('lets the same hunter submit a different hint', function () {
+    postHintFrom(['hash-rh1'], 'new hint');
+    postHintFrom(['hash-rh1'], 'other hint');
+
+    expect(Db::count('mhhunthelper', 'rh_hint_submissions', ['hint' => 'new hint']))->toBe(1)
+        ->and(Db::count('mhhunthelper', 'rh_hint_submissions', ['hint' => 'other hint']))->toBe(1);
+});
+
+it('lets a hunter resubmit a hint only after the 24 h window', function (int $age, int $rows) {
+    Db::insert('mhhunthelper', 'rh_hint_submissions', ['hint' => 'new hint', 'hunter_id_hash' => 'hash-rh1', 'entry_timestamp' => time() - $age]);
+
+    postHintFrom(['hash-rh1'], 'new hint');
+
+    expect(Db::count('mhhunthelper', 'rh_hint_submissions', ['hint' => 'new hint']))->toBe($rows);
+})->with(['23 h ago' => [82800, 1], '25 h ago' => [90000, 2]]);
 
 it('confirms a hint on the 5th distinct hunter within 24 h', function () {
     Db::insert('mhhunthelper', 'rh_tracker', ['date' => gmdate('Y-m-d'), 'location_id' => locationId('Sand Crypts')]);
@@ -112,7 +128,7 @@ it('returns 404 when hint is missing', function () {
 it('masks a stale timestamp', function () {
     $r = Intake::post('/rh_intake.php', rhHint('new hint')->at(-60));
 
-    expect(body($r))->toBe(MASKED_SUCCESS)
+    expect(body($r))->toBe(MASKED_SUCCESS_RH)
         ->and(Db::count('mhhunthelper', 'rh_hint_submissions'))->toBe(0);
 });
 

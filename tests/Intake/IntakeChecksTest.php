@@ -23,7 +23,7 @@ function priorHunt(int $userId, int $timestamp, ?int $charmId): void
 it('stores a valid hunt and returns masked success', function () {
     $r = Intake::post('/intake.php', hunt());
 
-    expect(body($r))->toBe(MASKED_SUCCESS)
+    expect(body($r))->toBe(MASKED_SUCCESS_PAST_RH_INCLUDE)
         ->and($r->getHeaderLine('Content-Type'))->toBe('application/json')
         ->and(Db::count('mhhunthelper', 'hunts', ['user_id' => 1, 'entry_id' => 123456789]))->toBe(1);
 });
@@ -102,7 +102,7 @@ it('rejects a hunt 896 s after a charmed hunt', function () {
 
     $r = Intake::post('/intake.php', hunt());
 
-    expect(body($r))->toBe(MASKED_SUCCESS)
+    expect(body($r))->toBe(MASKED_SUCCESS_PAST_RH_INCLUDE)
         ->and(huntsFor())->toBe(1)
         ->and(State::errorLog())->toContain('Tried to submit a hunt faster than 15 minutes');
 });
@@ -136,7 +136,7 @@ it('records a relic hunter sighting instead of a hunt', function () {
     $r = Intake::post('/intake.php', Payload::fixture('rh_sighting')->at(0));
 
     $aliasId = Db::rows('mhhunthelper', "SELECT id FROM locations WHERE name = 'Living/Twisted Garden'")[0]['id'];
-    expect(body($r))->toBe(MASKED_SUCCESS)
+    expect(body($r))->toBe(MASKED_SUCCESS_RH)
         ->and(Db::count('mhhunthelper', 'hunts'))->toBe(0)
         ->and(Db::count('mhhunthelper', 'rh_tracker', ['date' => gmdate('Y-m-d'), 'location_id' => $aliasId]))->toBe(1)
         ->and(State::readJson('tracker')['rh']['location'])->toBe('Living/Twisted Garden');
@@ -145,14 +145,14 @@ it('records a relic hunter sighting instead of a hunt', function () {
 it('drops Frostwing Commander hunts at location 39', function () {
     $r = Intake::post('/intake.php', hunt()->set('mouse', 'Frostwing Commander')->set('location.id', '39'));
 
-    expect(body($r))->toBe(MASKED_SUCCESS)
+    expect(body($r))->toBe(MASKED_SUCCESS_PAST_RH_INCLUDE)
         ->and(huntsFor())->toBe(0);
 });
 
 it('drops prize-mouse hunts', function () {
     $r = Intake::post('/intake.php', hunt()->set('mouse', 'Lucky me, a prize mouse wandered by!'));
 
-    expect(body($r))->toBe(MASKED_SUCCESS)
+    expect(body($r))->toBe(MASKED_SUCCESS_PAST_RH_INCLUDE)
         ->and(huntsFor())->toBe(0);
 });
 

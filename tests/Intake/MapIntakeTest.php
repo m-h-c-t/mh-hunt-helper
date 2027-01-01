@@ -24,7 +24,7 @@ it('records a new map with its mice', function () {
     $r = Intake::post('/map_intake.php', map());
 
     $mice = Db::rows('mhmapspotter', 'SELECT m.name FROM map_mice mm JOIN mice m ON m.id = mm.mouse_id WHERE mm.map_id = 2000 ORDER BY m.name');
-    expect(body($r))->toBe(MASKED_SUCCESS)
+    expect(body($r))->toBe(MASKED_SUCCESS_MAP)
         ->and(Db::count('mhmapspotter', 'map_records', ['map_id' => 2000, 'map_type_id' => 171, 'user_id' => 1, 'extension_version' => 9999]))->toBe(1)
         ->and(array_column($mice, 'name'))->toBe(['Brown', 'Dwarf', 'White']);
 });
@@ -72,7 +72,7 @@ it('drops old Arduous Chrome maps', function () {
 it('masks a bad extension version', function () {
     $r = Intake::post('/map_intake.php', map()->set('extension_version', '1'));
 
-    expect(body($r))->toBe(MASKED_SUCCESS)
+    expect(body($r))->toBe(MASKED_SUCCESS_MAP)
         ->and(mapRecords())->toBe(1);
 });
 

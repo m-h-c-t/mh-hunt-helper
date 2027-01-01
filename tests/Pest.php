@@ -3,10 +3,19 @@
 use Tests\Support\State;
 
 /*
- * Every sendResponse() call in the legacy code returns this body, whatever status it was given
- * ($dev_mode = false in public/send_response.php).
+ * Every sendResponse() call in the legacy code returns one of these bodies, whatever status it was given
+ * ($dev_mode = false in public/send_response.php). The endpoint's RESPONSE_INFO_TYPE picks the wording;
+ * without one it says "hunt".
  */
 const MASKED_SUCCESS = '{"status":"success","message":"Thanks for the hunt info!"}';
+const MASKED_SUCCESS_MAP = '{"status":"success","message":"Thanks for the map info!"}';
+const MASKED_SUCCESS_CONVERTIBLE = '{"status":"success","message":"Thanks for the convertible info!"}';
+const MASKED_SUCCESS_RH = '{"status":"success","message":"Thanks for the Relic Hunter info!"}';
+
+// characterizes: intake.php includes rh_intake.php for every hunt, and that file defines RESPONSE_INFO_TYPE
+// unconditionally, so any hunt that gets past check-time.php is answered with the Relic Hunter wording.
+// Hunts rejected earlier (version, time) still get MASKED_SUCCESS.
+const MASKED_SUCCESS_PAST_RH_INCLUDE = MASKED_SUCCESS_RH;
 
 pest()->beforeEach(fn() => State::reset())->in('Intake', 'ReadOnly');
 

@@ -48,7 +48,7 @@ it('rejects a consumed uuid', function () {
     $first = Intake::post('/intake.php', $hunt->set('uuid', $uuid), withUuid: false);
     $second = Intake::post('/intake.php', $hunt->set('uuid', $uuid)->set('entry_id', '123456790'), withUuid: false);
 
-    expect(body($first))->toBe(MASKED_SUCCESS)
+    expect(body($first))->toBe(MASKED_SUCCESS_PAST_RH_INCLUDE)
         ->and(body($second))->toBe('')
         ->and(Db::count('mhhunthelper', 'hunts'))->toBe(1)
         ->and(State::errorLog())->toContain('Failed uuid test with hunter_id_hash: hash-alice');
@@ -70,7 +70,7 @@ it('accepts a uuid 17 seconds old', function () {
 
     $r = Intake::post('/intake.php', $hunt, withUuid: false);
 
-    expect(body($r))->toBe(MASKED_SUCCESS)
+    expect(body($r))->toBe(MASKED_SUCCESS_PAST_RH_INCLUDE)
         ->and(Db::count('mhhunthelper', 'hunts'))->toBe(1)
         ->and(State::redis()->exists('22222222-2222-4222-8222-222222222222'))->toBe(0);
 });
