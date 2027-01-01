@@ -29,7 +29,9 @@ services:
 
   mysql:
     image: mysql:8.0
-    command: ["--event-scheduler=OFF"]
+    # The data is disposable, so skip the per-commit disk syncs: the fixtures are ~20k single-row
+    # inserts, and syncing each one can take longer than the healthcheck allows.
+    command: ["--event-scheduler=OFF", "--skip-log-bin", "--innodb-flush-log-at-trx-commit=0", "--innodb-doublewrite=0"]
     environment:
       MYSQL_ROOT_PASSWORD: test
     volumes:
