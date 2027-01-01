@@ -1,7 +1,5 @@
 <?php
 
-define('RESPONSE_INFO_TYPE', 'Relic Hunter');
-
 const RH_HINT_CONFIRMATION_COUNT = 5;
 const RH_HINT_CONFIRMATION_WINDOW_HOURS = 24;
 
@@ -12,6 +10,7 @@ if (!defined('not_direct_access') && isset($_SERVER['REQUEST_METHOD']) && $_SERV
 
 if (!defined('not_direct_access') && !empty($_POST['hint']) && !empty($_REQUEST['hunter_id_hash'])) {
     define('not_direct_access', true);
+    define('RESPONSE_INFO_TYPE', 'Relic Hunter');
     require_once "check-cors.php";
     require_once "uuid.php";
     require_once "check-ban.php";
@@ -25,8 +24,10 @@ if (!defined('not_direct_access') && !empty($_POST['hint']) && !empty($_REQUEST[
 
 require_once "check-direct-access.php";
 
-// Check if Relic Hunter submission
+// Check if Relic Hunter submission. intake.php includes this file for every hunt, so only
+// name the response after Relic Hunter when this really is one.
 if (!empty($_POST['rh_environment']) && !empty($user_id)) {
+    define('RESPONSE_INFO_TYPE', 'Relic Hunter');
     recordRelicHunter();
     sendResponse('success', "Thanks for reporting RH!");
 }

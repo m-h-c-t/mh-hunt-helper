@@ -98,7 +98,7 @@ it('creates an unknown mouse by name', function () {
 it('masks each missing required field', function (string $field, string $logged) {
     $r = Intake::post('/intake.php', hunt()->without($field));
 
-    expect(body($r))->toBe(MASKED_SUCCESS_PAST_RH_INCLUDE)
+    expect(body($r))->toBe(MASKED_SUCCESS)
         ->and(huntsFor())->toBe(0)
         ->and(State::errorLog())->toContain($logged);
 })->with([
@@ -120,7 +120,7 @@ it('masks each missing required field', function (string $field, string $logged)
 it('masks non-numeric ids and stats', function (string $field) {
     $r = Intake::post('/intake.php', hunt()->set($field, 'abc'));
 
-    expect(body($r))->toBe(MASKED_SUCCESS_PAST_RH_INCLUDE)
+    expect(body($r))->toBe(MASKED_SUCCESS)
         ->and(huntsFor())->toBe(0);
 })->with(['entry_id', 'location.id', 'trap.id', 'base.id', 'attraction_bonus', 'total_luck', 'total_power']);
 
@@ -130,7 +130,7 @@ it('accepts zero for numeric stats but not for entry_id', function () {
 
     State::reset();
     $r = Intake::post('/intake.php', hunt()->set('entry_id', '0'));
-    expect(body($r))->toBe(MASKED_SUCCESS_PAST_RH_INCLUDE)
+    expect(body($r))->toBe(MASKED_SUCCESS)
         ->and(huntsFor())->toBe(0);
 });
 
@@ -162,7 +162,7 @@ it('stops a charmed duplicate at the 15-minute rule instead', function () {
 
     $r = Intake::post('/intake.php', hunt());
 
-    expect(body($r))->toBe(MASKED_SUCCESS_PAST_RH_INCLUDE)
+    expect(body($r))->toBe(MASKED_SUCCESS)
         ->and(huntsFor())->toBe(1)
         ->and(State::errorLog())->toContain('faster than 15 minutes')
         ->and(State::errorLog())->not->toContain('Hunt already existed');
@@ -221,7 +221,7 @@ it('returns success and notifies the giveaway even when the hunt transaction fai
     $r = Intake::post('/intake.php', hunt()->set('loot.1', $loot));
 
     // characterizes: Phase 5 fixes this (failed hunts must not reach the giveaway).
-    expect(body($r))->toBe(MASKED_SUCCESS_PAST_RH_INCLUDE)
+    expect(body($r))->toBe(MASKED_SUCCESS)
         ->and(Db::count('mhhunthelper', 'hunts'))->toBe(0)
         ->and(Db::count('mhhunthelper', 'hunt_loot'))->toBe(0)
         ->and(State::errorLog())->toContain('Failed transaction')

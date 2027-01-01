@@ -12,11 +12,6 @@ const MASKED_SUCCESS_MAP = '{"status":"success","message":"Thanks for the map in
 const MASKED_SUCCESS_CONVERTIBLE = '{"status":"success","message":"Thanks for the convertible info!"}';
 const MASKED_SUCCESS_RH = '{"status":"success","message":"Thanks for the Relic Hunter info!"}';
 
-// characterizes: intake.php includes rh_intake.php for every hunt, and that file defines RESPONSE_INFO_TYPE
-// unconditionally, so any hunt that gets past check-time.php is answered with the Relic Hunter wording.
-// Hunts rejected earlier (version, time) still get MASKED_SUCCESS.
-const MASKED_SUCCESS_PAST_RH_INCLUDE = MASKED_SUCCESS_RH;
-
 pest()->beforeEach(fn() => State::reset())->in('Intake', 'ReadOnly');
 
 // A read-only page that dies mid-render can still return 200 with a truncated body (output already flushed),
