@@ -39,6 +39,7 @@ print '<div class="table-responsive"><table id="results_table" class="table tabl
 </thead><tbody>';
 
 foreach ($results as $row) {
+    $row = array_map(fn($value) => htmlspecialchars((string) $value), $row);
     print "<tr>";
     print "<td>$row[count]</td>";
     print "<td>$row[prelocation]</td>";

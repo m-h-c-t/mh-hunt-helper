@@ -69,6 +69,11 @@ $( function() {
         }
     }
 
+    // Names come from submitted hunts, so they must never be read as HTML.
+    function escapeHtml(text) {
+        return $('<div>').text(text).html();
+    }
+
     function renderResultsTable(data) {
         var final_html = `<table id="results_table" class="table table-striped table-hover" style="width:100%">
             <thead>
@@ -120,7 +125,7 @@ $( function() {
             }
 
             final_html += `<tr>
-                <td>${row.item}</td>
+                <td>${escapeHtml(row.item)}</td>
                 <td>${avg_qty_text}</td>
                 <td>${chance_for_any_text}</td>
                 <td>${min_max_qty_text}</td>

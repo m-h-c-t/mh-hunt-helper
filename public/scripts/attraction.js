@@ -101,6 +101,11 @@ $( function() {
         }
     }
 
+    // Names come from submitted hunts, so they must never be read as HTML.
+    function escapeHtml(text) {
+        return $('<div>').text(text).html();
+    }
+
     function renderResultsTable(data) {
         var final_html = '<table id="results_table" class="table table-striped table-hover" style="width:100%">'
             + '<thead><tr><th>Location</th><th>Stage</th><th>Cheese</th><th>Rate</th>'
@@ -108,14 +113,14 @@ $( function() {
 
         var all_stages = '';
         data.forEach(function(row) {
-            var stage = (row.stage ? row.stage : '');
+            var stage = (row.stage ? escapeHtml(row.stage) : '');
             all_stages += stage;
             var rate = row.rate/10000;
             var moe = 1.96 * Math.sqrt(rate * (1 - rate) / row.total_hunts) * 100;
             final_html += '<tr><td>'
-                + row.location + '</td><td>'
+                + escapeHtml(row.location) + '</td><td>'
                 + stage + '</td><td>'
-                + row.cheese + '</td><td>'
+                + escapeHtml(row.cheese) + '</td><td>'
                 + parseFloat(((row.rate)/100).toFixed(2)) + '%</td><td>'
                 + moe.toFixed(2) + '%</td><td>'
                 + row.total_hunts + '</td></tr>';
