@@ -10,7 +10,8 @@ require_once "config.php";
 
 main();
 
-function main() {
+function main()
+{
     global $pdo;
     if (empty($_REQUEST['item_id']) || empty($_REQUEST['item_type'])) {
         return;
@@ -57,33 +58,37 @@ function main() {
     die($response);
 }
 
-function connectMHHH() {
+function connectMHHH()
+{
     global $pdo, $servername, $dbname, $username, $password, $port;
     require_once "db-connect.php";
 }
 
-function connectMMS() {
+function connectMMS()
+{
     global $pdo, $mms_servername, $mms_dbname, $mms_username, $mms_password, $mms_port;
     $pdo = new PDO("mysql:host=$mms_servername;port=$mms_port;dbname=$mms_dbname;charset=utf8", $mms_username, $mms_password);
-    $pdo->setAttribute( PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION );
+    $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
 }
 
-function connectMHC() {
+function connectMHC()
+{
     global $pdo, $convertible_servername, $convertible_dbname, $convertible_username, $convertible_password, $convertible_port;
     $pdo = new PDO("mysql:host=$convertible_servername;port=$convertible_port;dbname=$convertible_dbname;charset=utf8", $convertible_username, $convertible_password);
-    $pdo->setAttribute( PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION );
+    $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
 }
 
 // Loot rates by location
-function getItem($query_all, $query_one, $params) {
+function getItem($query_all, $query_one, $params)
+{
     global $pdo;
 
     $response = json_encode([]);
     if ($_REQUEST['item_id'] === 'all') {
         $query = $pdo->prepare($query_all);
         $query->execute();
-        while($row = $query->fetch(PDO::FETCH_ASSOC)) {
-            $item_array[] = ["id" => (int)$row['id'], "value" => $row['name']];
+        while ($row = $query->fetch(PDO::FETCH_ASSOC)) {
+            $item_array[] = ["id" => (int) $row['id'], "value" => $row['name']];
         }
 
         $response = json_encode($item_array);
@@ -99,7 +104,8 @@ function getItem($query_all, $query_one, $params) {
     return $response;
 }
 
-function getMouseQuery(&$query_all, &$query_one, &$params) {
+function getMouseQuery(&$query_all, &$query_one, &$params)
+{
     $table = generateTable("attractions");
 
     $min_hunts = 0;
@@ -119,7 +125,8 @@ function getMouseQuery(&$query_all, &$query_one, &$params) {
         WHERE h.mouse_id = ? AND total_hunts > ?';
 }
 
-function getLootQuery(&$query_all, &$query_one) {
+function getLootQuery(&$query_all, &$query_one)
+{
     $table = generateTable("drops");
 
     # blocking gold
@@ -134,7 +141,8 @@ function getLootQuery(&$query_all, &$query_one) {
         WHERE h.loot_id = ?';
 }
 
-function generateTable($table) {
+function generateTable($table)
+{
     $code_names_only = true;
     $silent = true;
     require_once "filters.php";
@@ -147,7 +155,8 @@ function generateTable($table) {
     return $table;
 }
 
-function getMapQuery(&$query_all, &$query_one) {
+function getMapQuery(&$query_all, &$query_one)
+{
     $query_all = 'SELECT m.id, m.name FROM mhmapspotter.maps m ORDER BY m.name ASC';
     $query_one = 'SELECT m.name as mouse, mma.rate, mma.seen_maps, mma.total_maps
         FROM mhmapspotter.map_mice_aggr mma
@@ -156,7 +165,8 @@ function getMapQuery(&$query_all, &$query_one) {
         ORDER BY mma.rate DESC';
 }
 
-function getMouseMapsQuery(&$query_all, &$query_one) {
+function getMouseMapsQuery(&$query_all, &$query_one)
+{
     $query_all = 'SELECT m.id, m.name FROM mhmapspotter.mice m ORDER BY m.name ASC';
     $query_one = 'SELECT m.name as map, mma.rate, mma.seen_maps, mma.total_maps
         FROM mhmapspotter.map_mice_aggr mma
@@ -165,7 +175,8 @@ function getMouseMapsQuery(&$query_all, &$query_one) {
         ORDER BY mma.rate DESC';
 }
 
-function getConvertibleQuery(&$query_all, &$query_one) {
+function getConvertibleQuery(&$query_all, &$query_one)
+{
     $query_all = 'SELECT c.id, c.name FROM mhconverter.convertibles c ORDER BY c.name ASC';
     $query_one = 'SELECT aci.convertible_id as conv, i.name as item,
         aci.total_convertibles_opened as total,	aci.total_item_quantity as total_items,
@@ -180,7 +191,8 @@ function getConvertibleQuery(&$query_all, &$query_one) {
         where aci.convertible_id = ?';
 }
 
-function getReverseConvertibleQuery(&$query_all, &$query_one) {
+function getReverseConvertibleQuery(&$query_all, &$query_one)
+{
     $query_all = 'SELECT i.id, i.name FROM mhconverter.items i ORDER BY i.name ASC';
     $query_one = 'SELECT
         -- aci.convertible_id as conv,

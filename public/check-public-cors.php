@@ -1,10 +1,11 @@
 <?php
+
 // Set CORS policy on public API endpoints
 
 $public_cors_whitelist = [
     'https://www.mousehuntgame.com',
     'https://markethunt.win',
-    'https://dev.markethunt.win'
+    'https://dev.markethunt.win',
 ];
 
 if (array_key_exists('HTTP_ORIGIN', $_SERVER)) {

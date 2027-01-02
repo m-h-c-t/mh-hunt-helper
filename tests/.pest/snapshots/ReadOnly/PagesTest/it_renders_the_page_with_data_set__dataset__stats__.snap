@@ -1,0 +1,17 @@
+HTTP 200
+Content-Type: text/html; charset=UTF-8
+
+<table class="table table-hover table-bordered" style="width:auto;margin:auto;">
+    <thead>
+        <tr><th colspan="2" class="text-center">Stats so far <small class="text-muted">(updated hourly)</small></th></tr></thead>
+    <tbody><tr><td>Contributors</td><td>7350 - Thank you! :)</td></tr><tr><td>Hunt submissions</td><td>53707849</td></tr><tr><td>Map submissions</td><td>1295985</td></tr><tr><td>Convertible submissions</td><td>7872820</td></tr><tr><td>Traps</td><td>233</td></tr><tr><td>Bases</td><td>147</td></tr><tr><td>Charms</td><td>267</td></tr><tr><td>Cheese</td><td>150</td></tr><tr><td>Mice</td><td>1305</td></tr><tr><td>Locations</td><td>85</td></tr><tr><td>Stages</td><td>698</td></tr><tr><td>Loot</td><td>1185</td></tr><tr><td>Maps</td><td>181</td></tr><tr><td>Convertibles</td><td>1307</td></tr>    </tbody>
+</table><br/><table class="table table-hover table-bordered text-center" style="width:auto;margin:auto;">
+    <thead>
+        <tr><th colspan="2" class="text-center">Top Hunt Contributors <small class="text-muted">(updated hourly)</small></th></tr></thead>
+        <tr><th class="text-center">Hunter</th><th class="text-center">Hunts</th></tr></thead>
+    <tbody><tr><td>(private)</td><td>166124</td></tr><tr><td>(private)</td><td>164834</td></tr><tr><td>(private)</td><td>145006</td></tr><tr><td>(private)</td><td>136853</td></tr><tr><td>(private)</td><td>133329</td></tr><tr><td>(private)</td><td>132049</td></tr><tr><td>(private)</td><td>128325</td></tr><tr><td>(private)</td><td>124980</td></tr><tr><td>(private)</td><td>124243</td></tr><tr><td>(private)</td><td>122765</td></tr></tbody></table><br/><table class="table table-hover table-bordered" style="width:auto;margin:auto;">
+    <thead>
+        <tr><th colspan="2" class="text-center">Mice missing / not tracked <small class="text-muted">(updated manually)</small></th></tr></thead>
+        <tr><th class="text-center">&num;</th><th>Mouse</th></tr></thead>
+    <tbody><tr><td class='text-center'>1</td><td>High Roller</td></tr><tr><td class='text-center'>2</td><td>Leprechaun</td></tr><tr><td class='text-center'>3</td><td>Mobster</td></tr><tr><td class='text-center'>4</td><td>Relic Hunter</td></tr><tr><td class='text-center'>5</td><td>Snooty</td></tr><tr><td class='text-center'>6</td><td>Treasurer</td></tr>    <tr><td></td><td>And all the new mice until caught.</td></tr>
+</tbody></table>

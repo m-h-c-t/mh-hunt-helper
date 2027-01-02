@@ -13,8 +13,7 @@ $uuid_timeout = 20;
 if (empty($_REQUEST['entry_timestamp'])) {
     error_log("UUID Request Failed, missing entry_timestamp");
     die();
-}
-else if(empty($_REQUEST['hunter_id_hash'])) {
+} elseif (empty($_REQUEST['hunter_id_hash'])) {
     error_log("UUID Request Failed, missing user_id");
     die();
 }
@@ -39,7 +38,6 @@ if (defined('not_direct_access')) {
     // Creating uuid
     $myuuid = Uuid::uuid4();
     $myuuid = $myuuid->toString();
-    $redis->set($myuuid,time());
+    $redis->set($myuuid, time());
     die($myuuid);
 }
-

@@ -1,0 +1,435 @@
+HTTP 200
+Content-Type: text/html; charset=UTF-8
+
+<html lang="en">
+<head>
+    <title>MHCT Map Helper</title>
+    <meta name="wot-verification" content="91f659cc74820ead4528"/>
+    <meta charset="utf-8">
+    <base href="/">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta property="og:title" content="MHCT MouseHunt Tools" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.mhct.win" />
+    <meta property="og:description" content="Tools to help with the MouseHunt game." />
+    <meta property="og:image" content="https://www.mhct.win/images/fb_image.jpg" />
+
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/css/bootstrap.min.css" integrity="sha512-Dop/vW3iOtayerlYAqCgkVr2aTr2ErwwTYOvRFUpzl2VhCMJyjQF0Q9TjUXIo6JhuM/3i0vVEt2e/7QQmnHQqw==" crossorigin="anonymous" />
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js" integrity="sha512-bLT0Qm9VnAYZDflyKcBaQ2gg0hSYNQrJ8RilYldYQ1FxQYoCLtUjuuRuZo+fjqhx/qtq/1itJ0C2ejDxltZVFg==" crossorigin="anonymous"></script>
+
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js" integrity="sha512-uto9mlQzrs59VwILcLiRYeLKPPbS/bT71da/OEBYEwcdNUk8jYIy+D176RYoop1Da+f9mvkYrmj5MCLZWEtQuA==" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/js/bootstrap.min.js" integrity="sha512-oBTprMeNEKCnqfuqKd6sbvFzmFQtlXS3e0C/RGFV0hD6QzhHV+ODfaQbAlmY6/q0ubbwlAM/nCJjkrgA3waLzg==" crossorigin="anonymous"></script>
+
+    
+    <script defer src="scripts/maphelper.js"></script>    </head>
+<body style="text-align: center;" class="text-center">
+    <!-- Jumbotron -->
+    <div class="jumbotron">
+        <h1>
+            MHCT Map Helper        </h1>
+         <a href="/" class="clickable"><span class="glyphicon glyphicon-chevron-left"></span> Main Page</a>    </div>
+    <div class="container-fluid">
+<div class="container-fluid" id="results"><!-- Results -->
+<h2 style="margin-top:0;">Results<span class="text-muted"> (1)</span></h2>
+
+<div class="row">
+    <div class="panel-group col-md-6 col-md-offset-3">
+        <div class="panel panel-danger">
+            <div class="panel-heading">2 mice not found!</div>
+                        <div class="panel-body">Dwarf</div>
+                        <div class="panel-body">Not A Real</div>
+                    </div>
+    </div>
+</div>
+<!-- nested collapse -->
+<div class="panel-group col-md-6 col-lg-4" id="accordion138">
+    <div class="panel panel-primary">
+        <div class="panel-heading">
+            <a class="btn bg-info" data-toggle="collapse" data-parent="#accordion138" href="#collapseThree38">
+                King&#039;s Arms (1)            </a>
+        </div>
+        <div id="collapseThree38" class="panel-collapse collapse">
+            <div class="panel-body">
+                <div class="panel-group" id="accordion238">
+                                        <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="btn btn-default" data-toggle="collapse" data-parent="#accordion238" href="#collapseThreeOne38---">
+                                  --- (1)                                </a>
+                            </h4>
+                        </div>
+                        <div id="collapseThreeOne38---" class="panel-collapse collapse in">
+                            <div class="table-responsive">
+                            <table class="table table-bordered" style="margin:0;">
+                                                            <tr>
+                                    <td>
+                                                                                <a href="/attractions.php?mouse=214" target="_blank">Brown</a><br/>
+                                        (<a href="https://mhwiki.hitgrab.com/wiki/index.php?search=Brown" target="_blank">wiki</a>)
+                                    </td>
+                                    <td style="padding:0;">
+                                        <table class="table table-bordered table-condensed table-striped" style="margin:0;">
+                                          <tr>
+                                              <td class="text-center">
+                                                  Cheese
+                                              </td>
+                                              <td>Attraction rate</td><td>Attracted Hunts</td><td>Total Hunts</td>                                          </tr>
+                                                                                    <tr>
+                                              <td>Swiss</td><td>25&#37;</td><td>2</td><td>8</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Gouda</td><td>8.77&#37;</td><td>5</td><td>57</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Brie</td><td>6.1&#37;</td><td>5</td><td>82</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Mozzarella</td><td>4.72&#37;</td><td>6</td><td>127</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>SUPER|brie+</td><td>2.71&#37;</td><td>11</td><td>406</td>                                          </tr>
+                                                                                </table>
+                                    </td>
+                                </tr>
+                                                        </table>
+                            </div>
+                        </div>
+                    </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- nested collapse -->
+<div class="panel-group col-md-6 col-lg-4" id="accordion118">
+    <div class="panel panel-primary">
+        <div class="panel-heading">
+            <a class="btn bg-info" data-toggle="collapse" data-parent="#accordion118" href="#collapseThree18">
+                Meadow (1)            </a>
+        </div>
+        <div id="collapseThree18" class="panel-collapse collapse">
+            <div class="panel-body">
+                <div class="panel-group" id="accordion218">
+                                        <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="btn btn-default" data-toggle="collapse" data-parent="#accordion218" href="#collapseThreeOne18---">
+                                  --- (1)                                </a>
+                            </h4>
+                        </div>
+                        <div id="collapseThreeOne18---" class="panel-collapse collapse in">
+                            <div class="table-responsive">
+                            <table class="table table-bordered" style="margin:0;">
+                                                            <tr>
+                                    <td>
+                                                                                <a href="/attractions.php?mouse=214" target="_blank">Brown</a><br/>
+                                        (<a href="https://mhwiki.hitgrab.com/wiki/index.php?search=Brown" target="_blank">wiki</a>)
+                                    </td>
+                                    <td style="padding:0;">
+                                        <table class="table table-bordered table-condensed table-striped" style="margin:0;">
+                                          <tr>
+                                              <td class="text-center">
+                                                  Cheese
+                                              </td>
+                                              <td>Attraction rate</td><td>Attracted Hunts</td><td>Total Hunts</td>                                          </tr>
+                                                                                    <tr>
+                                              <td>Mozzarella</td><td>18.18&#37;</td><td>2</td><td>11</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Marble</td><td>14.04&#37;</td><td>24</td><td>171</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Cheddar</td><td>12.45&#37;</td><td>31</td><td>249</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Gouda</td><td>7.14&#37;</td><td>55</td><td>770</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Swiss</td><td>6.74&#37;</td><td>6</td><td>89</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Brie</td><td>5.8&#37;</td><td>28</td><td>483</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>SUPER|brie+</td><td>3.38&#37;</td><td>9</td><td>266</td>                                          </tr>
+                                                                                </table>
+                                    </td>
+                                </tr>
+                                                        </table>
+                            </div>
+                        </div>
+                    </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- nested collapse -->
+<div class="panel-group col-md-6 col-lg-4" id="accordion128">
+    <div class="panel panel-primary">
+        <div class="panel-heading">
+            <a class="btn bg-info" data-toggle="collapse" data-parent="#accordion128" href="#collapseThree28">
+                Town of Gnawnia (1)            </a>
+        </div>
+        <div id="collapseThree28" class="panel-collapse collapse">
+            <div class="panel-body">
+                <div class="panel-group" id="accordion228">
+                                        <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="btn btn-default" data-toggle="collapse" data-parent="#accordion228" href="#collapseThreeOne28---">
+                                  --- (1)                                </a>
+                            </h4>
+                        </div>
+                        <div id="collapseThreeOne28---" class="panel-collapse collapse in">
+                            <div class="table-responsive">
+                            <table class="table table-bordered" style="margin:0;">
+                                                            <tr>
+                                    <td>
+                                                                                <a href="/attractions.php?mouse=214" target="_blank">Brown</a><br/>
+                                        (<a href="https://mhwiki.hitgrab.com/wiki/index.php?search=Brown" target="_blank">wiki</a>)
+                                    </td>
+                                    <td style="padding:0;">
+                                        <table class="table table-bordered table-condensed table-striped" style="margin:0;">
+                                          <tr>
+                                              <td class="text-center">
+                                                  Cheese
+                                              </td>
+                                              <td>Attraction rate</td><td>Attracted Hunts</td><td>Total Hunts</td>                                          </tr>
+                                                                                    <tr>
+                                              <td>Cheddar</td><td>15.84&#37;</td><td>32</td><td>202</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Marble</td><td>6.82&#37;</td><td>3</td><td>44</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Gouda</td><td>5.15&#37;</td><td>42</td><td>816</td>                                          </tr>
+                                                                                </table>
+                                    </td>
+                                </tr>
+                                                        </table>
+                            </div>
+                        </div>
+                    </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- nested collapse -->
+<div class="panel-group col-md-6 col-lg-4" id="accordion120">
+    <div class="panel panel-primary">
+        <div class="panel-heading">
+            <a class="btn bg-info" data-toggle="collapse" data-parent="#accordion120" href="#collapseThree20">
+                Mountain (1)            </a>
+        </div>
+        <div id="collapseThree20" class="panel-collapse collapse">
+            <div class="panel-body">
+                <div class="panel-group" id="accordion220">
+                                        <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="btn btn-default" data-toggle="collapse" data-parent="#accordion220" href="#collapseThreeOne20---">
+                                  --- (1)                                </a>
+                            </h4>
+                        </div>
+                        <div id="collapseThreeOne20---" class="panel-collapse collapse in">
+                            <div class="table-responsive">
+                            <table class="table table-bordered" style="margin:0;">
+                                                            <tr>
+                                    <td>
+                                                                                <a href="/attractions.php?mouse=214" target="_blank">Brown</a><br/>
+                                        (<a href="https://mhwiki.hitgrab.com/wiki/index.php?search=Brown" target="_blank">wiki</a>)
+                                    </td>
+                                    <td style="padding:0;">
+                                        <table class="table table-bordered table-condensed table-striped" style="margin:0;">
+                                          <tr>
+                                              <td class="text-center">
+                                                  Cheese
+                                              </td>
+                                              <td>Attraction rate</td><td>Attracted Hunts</td><td>Total Hunts</td>                                          </tr>
+                                                                                    <tr>
+                                              <td>Cheddar</td><td>14.58&#37;</td><td>14</td><td>96</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Marble</td><td>11.11&#37;</td><td>3</td><td>27</td>                                          </tr>
+                                                                                </table>
+                                    </td>
+                                </tr>
+                                                        </table>
+                            </div>
+                        </div>
+                    </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- nested collapse -->
+<div class="panel-group col-md-6 col-lg-4" id="accordion130">
+    <div class="panel panel-primary">
+        <div class="panel-heading">
+            <a class="btn bg-info" data-toggle="collapse" data-parent="#accordion130" href="#collapseThree30">
+                Windmill (1)            </a>
+        </div>
+        <div id="collapseThree30" class="panel-collapse collapse">
+            <div class="panel-body">
+                <div class="panel-group" id="accordion230">
+                                        <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="btn btn-default" data-toggle="collapse" data-parent="#accordion230" href="#collapseThreeOne30---">
+                                  --- (1)                                </a>
+                            </h4>
+                        </div>
+                        <div id="collapseThreeOne30---" class="panel-collapse collapse in">
+                            <div class="table-responsive">
+                            <table class="table table-bordered" style="margin:0;">
+                                                            <tr>
+                                    <td>
+                                                                                <a href="/attractions.php?mouse=214" target="_blank">Brown</a><br/>
+                                        (<a href="https://mhwiki.hitgrab.com/wiki/index.php?search=Brown" target="_blank">wiki</a>)
+                                    </td>
+                                    <td style="padding:0;">
+                                        <table class="table table-bordered table-condensed table-striped" style="margin:0;">
+                                          <tr>
+                                              <td class="text-center">
+                                                  Cheese
+                                              </td>
+                                              <td>Attraction rate</td><td>Attracted Hunts</td><td>Total Hunts</td>                                          </tr>
+                                                                                    <tr>
+                                              <td>Cheddar</td><td>13.97&#37;</td><td>19</td><td>136</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Marble</td><td>9.84&#37;</td><td>6</td><td>61</td>                                          </tr>
+                                                                                </table>
+                                    </td>
+                                </tr>
+                                                        </table>
+                            </div>
+                        </div>
+                    </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- nested collapse -->
+<div class="panel-group col-md-6 col-lg-4" id="accordion113">
+    <div class="panel panel-primary">
+        <div class="panel-heading">
+            <a class="btn bg-info" data-toggle="collapse" data-parent="#accordion113" href="#collapseThree13">
+                Harbour (1)            </a>
+        </div>
+        <div id="collapseThree13" class="panel-collapse collapse">
+            <div class="panel-body">
+                <div class="panel-group" id="accordion213">
+                                        <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="btn btn-default" data-toggle="collapse" data-parent="#accordion213" href="#collapseThreeOne13201">
+                                  No Bounty (1)                                </a>
+                            </h4>
+                        </div>
+                        <div id="collapseThreeOne13201" class="panel-collapse collapse ">
+                            <div class="table-responsive">
+                            <table class="table table-bordered" style="margin:0;">
+                                                            <tr>
+                                    <td>
+                                                                                <a href="/attractions.php?mouse=214" target="_blank">Brown</a><br/>
+                                        (<a href="https://mhwiki.hitgrab.com/wiki/index.php?search=Brown" target="_blank">wiki</a>)
+                                    </td>
+                                    <td style="padding:0;">
+                                        <table class="table table-bordered table-condensed table-striped" style="margin:0;">
+                                          <tr>
+                                              <td class="text-center">
+                                                  Cheese
+                                              </td>
+                                              <td>Attraction rate</td><td>Attracted Hunts</td><td>Total Hunts</td>                                          </tr>
+                                                                                    <tr>
+                                              <td>SUPER|brie+</td><td>6.82&#37;</td><td>35</td><td>513</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Gouda</td><td>6.27&#37;</td><td>33</td><td>526</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Brie</td><td>5.33&#37;</td><td>9</td><td>169</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Swiss</td><td>3.7&#37;</td><td>3</td><td>81</td>                                          </tr>
+                                                                                </table>
+                                    </td>
+                                </tr>
+                                                        </table>
+                            </div>
+                        </div>
+                    </div>
+                                        <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="btn btn-default" data-toggle="collapse" data-parent="#accordion213" href="#collapseThreeOne13182">
+                                  On Bounty (1)                                </a>
+                            </h4>
+                        </div>
+                        <div id="collapseThreeOne13182" class="panel-collapse collapse ">
+                            <div class="table-responsive">
+                            <table class="table table-bordered" style="margin:0;">
+                                                            <tr>
+                                    <td>
+                                                                                <a href="/attractions.php?mouse=214" target="_blank">Brown</a><br/>
+                                        (<a href="https://mhwiki.hitgrab.com/wiki/index.php?search=Brown" target="_blank">wiki</a>)
+                                    </td>
+                                    <td style="padding:0;">
+                                        <table class="table table-bordered table-condensed table-striped" style="margin:0;">
+                                          <tr>
+                                              <td class="text-center">
+                                                  Cheese
+                                              </td>
+                                              <td>Attraction rate</td><td>Attracted Hunts</td><td>Total Hunts</td>                                          </tr>
+                                                                                    <tr>
+                                              <td>Swiss</td><td>3.2&#37;</td><td>4</td><td>125</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>SUPER|brie+</td><td>3.16&#37;</td><td>15</td><td>474</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Gouda</td><td>1.39&#37;</td><td>8</td><td>576</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Brie</td><td>1.38&#37;</td><td>2</td><td>145</td>                                          </tr>
+                                                                                </table>
+                                    </td>
+                                </tr>
+                                                        </table>
+                            </div>
+                        </div>
+                    </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</div>
+</div><!-- helper Form -->
+<form novalidate name="item_list_form" method="post" action="/maphelper.php">
+    <div class="form-group row col-md-6 col-md-offset-3 col-sm-8 col-sm-offset-2">
+        <h2><i class="glyphicon glyphicon-pencil"></i> Mice</h2>
+        <textarea rows="10" class="form-control input-lg" placeholder="Copy map mice list here..." required name="mice" id="mice"
+          >Brown
+Dwarf
+Not A Real</textarea>
+    </div>
+    <div class="form-group row">
+        <button type="submit" class="btn btn-lg btn-primary col-xs-4 col-xs-offset-1 col-sm-2 col-sm-offset-3">Search</button>
+        <button type="button" id="reset" class="btn btn-lg btn-danger col-xs-4 col-xs-offset-2 col-sm-2 col-sm-offset-2">Reset</button>
+    </div>
+</form>
+<br/>
+    <p class="text-center">For more info, copy of the data, or if you want to help with data gathering, please look <a href="/">here</a>.
+    <br/>Or click <a href="donations.php">here</a> to show your support through a donation.</p>
+  </div></br>
+<div id="loader" class="loader"></div>
+<noscript id="deferred-styles">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.css" integrity="sha512-aOG0c6nPNzGk+5zjwyJaoRUgCdOrfSDhmMID2u4+OIslr0GjpLKo7Xm0Ao3xmpM4T8AmIouRkqwj1nrdVsLKEQ==" crossorigin="anonymous" />
+
+    
+    <link rel="stylesheet" type="text/css" href="styles/common.css">
+</noscript>
+<script>
+  var loadDeferredStyles = function() {
+    var addStylesNode = document.getElementById("deferred-styles");
+    var replacement = document.createElement("div");
+    replacement.innerHTML = addStylesNode.textContent;
+    document.body.appendChild(replacement)
+    addStylesNode.parentElement.removeChild(addStylesNode);
+  };
+  var raf = requestAnimationFrame || mozRequestAnimationFrame ||
+      webkitRequestAnimationFrame || msRequestAnimationFrame;
+  if (raf) raf(function() { window.setTimeout(loadDeferredStyles, 0); });
+  else window.addEventListener('load', loadDeferredStyles);
+</script>
+</body>
+</html>

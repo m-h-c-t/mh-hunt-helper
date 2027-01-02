@@ -1,0 +1,1079 @@
+HTTP 200
+Content-Type: text/html; charset=UTF-8
+
+<html lang="en">
+<head>
+    <title>MHCT Scavenger Helper</title>
+    <meta name="wot-verification" content="91f659cc74820ead4528"/>
+    <meta charset="utf-8">
+    <base href="/">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta property="og:title" content="MHCT MouseHunt Tools" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.mhct.win" />
+    <meta property="og:description" content="Tools to help with the MouseHunt game." />
+    <meta property="og:image" content="https://www.mhct.win/images/fb_image.jpg" />
+
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/css/bootstrap.min.css" integrity="sha512-Dop/vW3iOtayerlYAqCgkVr2aTr2ErwwTYOvRFUpzl2VhCMJyjQF0Q9TjUXIo6JhuM/3i0vVEt2e/7QQmnHQqw==" crossorigin="anonymous" />
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js" integrity="sha512-bLT0Qm9VnAYZDflyKcBaQ2gg0hSYNQrJ8RilYldYQ1FxQYoCLtUjuuRuZo+fjqhx/qtq/1itJ0C2ejDxltZVFg==" crossorigin="anonymous"></script>
+
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js" integrity="sha512-uto9mlQzrs59VwILcLiRYeLKPPbS/bT71da/OEBYEwcdNUk8jYIy+D176RYoop1Da+f9mvkYrmj5MCLZWEtQuA==" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.4.1/js/bootstrap.min.js" integrity="sha512-oBTprMeNEKCnqfuqKd6sbvFzmFQtlXS3e0C/RGFV0hD6QzhHV+ODfaQbAlmY6/q0ubbwlAM/nCJjkrgA3waLzg==" crossorigin="anonymous"></script>
+
+    
+    <script defer src="scripts/scavhelper.js"></script>    </head>
+<body style="text-align: center;" class="text-center">
+    <!-- Jumbotron -->
+    <div class="jumbotron">
+        <h1>
+            MHCT Scavenger Helper        </h1>
+         <a href="/" class="clickable"><span class="glyphicon glyphicon-chevron-left"></span> Main Page</a>    </div>
+    <div class="container-fluid">
+<div class="container-fluid" id="results"><!-- Results -->
+<h2 style="margin-top:0;">Results<span class="text-muted"> (2)</span></h2>
+
+<!-- nested collapse -->
+<div class="panel-group col-md-6 col-lg-4" id="accordion13">
+    <div class="panel panel-primary">
+        <div class="panel-heading">
+            <a class="btn bg-info" data-toggle="collapse" data-parent="#accordion13" href="#collapseThree3">
+                Bazaar (1)            </a>
+        </div>
+        <div id="collapseThree3" class="panel-collapse collapse">
+            <div class="panel-body">
+                <div class="panel-group" id="accordion23">
+                                        <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="btn btn-default" data-toggle="collapse" data-parent="#accordion23" href="#collapseThreeOne3---">
+                                  --- (1)                                </a>
+                            </h4>
+                        </div>
+                        <div id="collapseThreeOne3---" class="panel-collapse collapse in">
+                            <div class="table-responsive">
+                            <table class="table table-bordered" style="margin:0;">
+                                                            <tr>
+                                    <td>
+                                                                                <a href="/loot.php?item=80" target="_blank">Brie Cheese</a><br/>
+                                        (<a href="https://mhwiki.hitgrab.com/wiki/index.php?search=Brie+Cheese" target="_blank">wiki</a>)
+                                    </td>
+                                    <td style="padding:0;">
+                                        <table class="table table-bordered table-condensed table-striped" style="margin:0;">
+                                          <tr>
+                                              <td class="text-center">
+                                                  Cheese
+                                              </td>
+                                              <td>Drop rate</td><td>Total Catches</td><td>Total Catches</td>                                          </tr>
+                                                                                    <tr>
+                                              <td>Empowered SUPER|brie+</td><td>42.8571&#37;</td><td>7</td><td>7</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Gilded</td><td>26.3407&#37;</td><td>634</td><td>635</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>SUPER|brie+</td><td>21.2308&#37;</td><td>650</td><td>650</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Gouda</td><td>19.5652&#37;</td><td>46</td><td>46</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Brie</td><td>15.0000&#37;</td><td>40</td><td>40</td>                                          </tr>
+                                                                                </table>
+                                    </td>
+                                </tr>
+                                                        </table>
+                            </div>
+                        </div>
+                    </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- nested collapse -->
+<div class="panel-group col-md-6 col-lg-4" id="accordion128">
+    <div class="panel panel-primary">
+        <div class="panel-heading">
+            <a class="btn bg-info" data-toggle="collapse" data-parent="#accordion128" href="#collapseThree28">
+                Town of Gnawnia (1)            </a>
+        </div>
+        <div id="collapseThree28" class="panel-collapse collapse">
+            <div class="panel-body">
+                <div class="panel-group" id="accordion228">
+                                        <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="btn btn-default" data-toggle="collapse" data-parent="#accordion228" href="#collapseThreeOne28---">
+                                  --- (1)                                </a>
+                            </h4>
+                        </div>
+                        <div id="collapseThreeOne28---" class="panel-collapse collapse in">
+                            <div class="table-responsive">
+                            <table class="table table-bordered" style="margin:0;">
+                                                            <tr>
+                                    <td>
+                                                                                <a href="/loot.php?item=80" target="_blank">Brie Cheese</a><br/>
+                                        (<a href="https://mhwiki.hitgrab.com/wiki/index.php?search=Brie+Cheese" target="_blank">wiki</a>)
+                                    </td>
+                                    <td style="padding:0;">
+                                        <table class="table table-bordered table-condensed table-striped" style="margin:0;">
+                                          <tr>
+                                              <td class="text-center">
+                                                  Cheese
+                                              </td>
+                                              <td>Drop rate</td><td>Total Catches</td><td>Total Catches</td>                                          </tr>
+                                                                                    <tr>
+                                              <td>SUPER|brie+</td><td>22.5146&#37;</td><td>342</td><td>344</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Gilded</td><td>22.0859&#37;</td><td>326</td><td>329</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Brie</td><td>16.6023&#37;</td><td>259</td><td>272</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Dumpling</td><td>5.6140&#37;</td><td>285</td><td>286</td>                                          </tr>
+                                                                                </table>
+                                    </td>
+                                </tr>
+                                                        </table>
+                            </div>
+                        </div>
+                    </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- nested collapse -->
+<div class="panel-group col-md-6 col-lg-4" id="accordion130">
+    <div class="panel panel-primary">
+        <div class="panel-heading">
+            <a class="btn bg-info" data-toggle="collapse" data-parent="#accordion130" href="#collapseThree30">
+                Windmill (1)            </a>
+        </div>
+        <div id="collapseThree30" class="panel-collapse collapse">
+            <div class="panel-body">
+                <div class="panel-group" id="accordion230">
+                                        <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="btn btn-default" data-toggle="collapse" data-parent="#accordion230" href="#collapseThreeOne30---">
+                                  --- (1)                                </a>
+                            </h4>
+                        </div>
+                        <div id="collapseThreeOne30---" class="panel-collapse collapse in">
+                            <div class="table-responsive">
+                            <table class="table table-bordered" style="margin:0;">
+                                                            <tr>
+                                    <td>
+                                                                                <a href="/loot.php?item=80" target="_blank">Brie Cheese</a><br/>
+                                        (<a href="https://mhwiki.hitgrab.com/wiki/index.php?search=Brie+Cheese" target="_blank">wiki</a>)
+                                    </td>
+                                    <td style="padding:0;">
+                                        <table class="table table-bordered table-condensed table-striped" style="margin:0;">
+                                          <tr>
+                                              <td class="text-center">
+                                                  Cheese
+                                              </td>
+                                              <td>Drop rate</td><td>Total Catches</td><td>Total Catches</td>                                          </tr>
+                                                                                    <tr>
+                                              <td>SUPER|brie+</td><td>21.6346&#37;</td><td>208</td><td>210</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Brie</td><td>14.6119&#37;</td><td>219</td><td>231</td>                                          </tr>
+                                                                                </table>
+                                    </td>
+                                </tr>
+                                                        </table>
+                            </div>
+                        </div>
+                    </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- nested collapse -->
+<div class="panel-group col-md-6 col-lg-4" id="accordion120">
+    <div class="panel panel-primary">
+        <div class="panel-heading">
+            <a class="btn bg-info" data-toggle="collapse" data-parent="#accordion120" href="#collapseThree20">
+                Mountain (1)            </a>
+        </div>
+        <div id="collapseThree20" class="panel-collapse collapse">
+            <div class="panel-body">
+                <div class="panel-group" id="accordion220">
+                                        <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="btn btn-default" data-toggle="collapse" data-parent="#accordion220" href="#collapseThreeOne20---">
+                                  --- (1)                                </a>
+                            </h4>
+                        </div>
+                        <div id="collapseThreeOne20---" class="panel-collapse collapse in">
+                            <div class="table-responsive">
+                            <table class="table table-bordered" style="margin:0;">
+                                                            <tr>
+                                    <td>
+                                                                                <a href="/loot.php?item=80" target="_blank">Brie Cheese</a><br/>
+                                        (<a href="https://mhwiki.hitgrab.com/wiki/index.php?search=Brie+Cheese" target="_blank">wiki</a>)
+                                    </td>
+                                    <td style="padding:0;">
+                                        <table class="table table-bordered table-condensed table-striped" style="margin:0;">
+                                          <tr>
+                                              <td class="text-center">
+                                                  Cheese
+                                              </td>
+                                              <td>Drop rate</td><td>Total Catches</td><td>Total Catches</td>                                          </tr>
+                                                                                    <tr>
+                                              <td>Gouda</td><td>20.7317&#37;</td><td>82</td><td>83</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>SUPER|brie+</td><td>20.5394&#37;</td><td>482</td><td>482</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Brie</td><td>16.1943&#37;</td><td>247</td><td>250</td>                                          </tr>
+                                                                                </table>
+                                    </td>
+                                </tr>
+                                                        </table>
+                            </div>
+                        </div>
+                    </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- nested collapse -->
+<div class="panel-group col-md-6 col-lg-4" id="accordion124">
+    <div class="panel panel-primary">
+        <div class="panel-heading">
+            <a class="btn bg-info" data-toggle="collapse" data-parent="#accordion124" href="#collapseThree24">
+                Ronza&#039;s Traveling Shoppe (1)            </a>
+        </div>
+        <div id="collapseThree24" class="panel-collapse collapse">
+            <div class="panel-body">
+                <div class="panel-group" id="accordion224">
+                                        <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="btn btn-default" data-toggle="collapse" data-parent="#accordion224" href="#collapseThreeOne24---">
+                                  --- (1)                                </a>
+                            </h4>
+                        </div>
+                        <div id="collapseThreeOne24---" class="panel-collapse collapse in">
+                            <div class="table-responsive">
+                            <table class="table table-bordered" style="margin:0;">
+                                                            <tr>
+                                    <td>
+                                                                                <a href="/loot.php?item=80" target="_blank">Brie Cheese</a><br/>
+                                        (<a href="https://mhwiki.hitgrab.com/wiki/index.php?search=Brie+Cheese" target="_blank">wiki</a>)
+                                    </td>
+                                    <td style="padding:0;">
+                                        <table class="table table-bordered table-condensed table-striped" style="margin:0;">
+                                          <tr>
+                                              <td class="text-center">
+                                                  Cheese
+                                              </td>
+                                              <td>Drop rate</td><td>Total Catches</td><td>Total Catches</td>                                          </tr>
+                                                                                    <tr>
+                                              <td>SUPER|brie+</td><td>20.4354&#37;</td><td>2021</td><td>2046</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Empowered SUPER|brie+</td><td>20.0000&#37;</td><td>10</td><td>10</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Brie</td><td>14.7651&#37;</td><td>298</td><td>309</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Gouda</td><td>5.6458&#37;</td><td>4800</td><td>4987</td>                                          </tr>
+                                                                                </table>
+                                    </td>
+                                </tr>
+                                                        </table>
+                            </div>
+                        </div>
+                    </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- nested collapse -->
+<div class="panel-group col-md-6 col-lg-4" id="accordion116">
+    <div class="panel panel-primary">
+        <div class="panel-heading">
+            <a class="btn bg-info" data-toggle="collapse" data-parent="#accordion116" href="#collapseThree16">
+                Laboratory (1)            </a>
+        </div>
+        <div id="collapseThree16" class="panel-collapse collapse">
+            <div class="panel-body">
+                <div class="panel-group" id="accordion216">
+                                        <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="btn btn-default" data-toggle="collapse" data-parent="#accordion216" href="#collapseThreeOne16---">
+                                  --- (1)                                </a>
+                            </h4>
+                        </div>
+                        <div id="collapseThreeOne16---" class="panel-collapse collapse in">
+                            <div class="table-responsive">
+                            <table class="table table-bordered" style="margin:0;">
+                                                            <tr>
+                                    <td>
+                                                                                <a href="/loot.php?item=80" target="_blank">Brie Cheese</a><br/>
+                                        (<a href="https://mhwiki.hitgrab.com/wiki/index.php?search=Brie+Cheese" target="_blank">wiki</a>)
+                                    </td>
+                                    <td style="padding:0;">
+                                        <table class="table table-bordered table-condensed table-striped" style="margin:0;">
+                                          <tr>
+                                              <td class="text-center">
+                                                  Cheese
+                                              </td>
+                                              <td>Drop rate</td><td>Total Catches</td><td>Total Catches</td>                                          </tr>
+                                                                                    <tr>
+                                              <td>Magical Rancid Radioactive Blue</td><td>18.9723&#37;</td><td>1771</td><td>1772</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Radioactive Blue</td><td>8.1633&#37;</td><td>441</td><td>456</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>SUPER|brie+</td><td>7.0197&#37;</td><td>812</td><td>812</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Rancid Radioactive Blue</td><td>5.0000&#37;</td><td>220</td><td>227</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Brie</td><td>2.8409&#37;</td><td>528</td><td>538</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Dumpling</td><td>2.3256&#37;</td><td>129</td><td>132</td>                                          </tr>
+                                                                                </table>
+                                    </td>
+                                </tr>
+                                                        </table>
+                            </div>
+                        </div>
+                    </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- nested collapse -->
+<div class="panel-group col-md-6 col-lg-4" id="accordion138">
+    <div class="panel panel-primary">
+        <div class="panel-heading">
+            <a class="btn bg-info" data-toggle="collapse" data-parent="#accordion138" href="#collapseThree38">
+                King&#039;s Arms (1)            </a>
+        </div>
+        <div id="collapseThree38" class="panel-collapse collapse">
+            <div class="panel-body">
+                <div class="panel-group" id="accordion238">
+                                        <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="btn btn-default" data-toggle="collapse" data-parent="#accordion238" href="#collapseThreeOne38---">
+                                  --- (1)                                </a>
+                            </h4>
+                        </div>
+                        <div id="collapseThreeOne38---" class="panel-collapse collapse in">
+                            <div class="table-responsive">
+                            <table class="table table-bordered" style="margin:0;">
+                                                            <tr>
+                                    <td>
+                                                                                <a href="/loot.php?item=80" target="_blank">Brie Cheese</a><br/>
+                                        (<a href="https://mhwiki.hitgrab.com/wiki/index.php?search=Brie+Cheese" target="_blank">wiki</a>)
+                                    </td>
+                                    <td style="padding:0;">
+                                        <table class="table table-bordered table-condensed table-striped" style="margin:0;">
+                                          <tr>
+                                              <td class="text-center">
+                                                  Cheese
+                                              </td>
+                                              <td>Drop rate</td><td>Total Catches</td><td>Total Catches</td>                                          </tr>
+                                                                                    <tr>
+                                              <td>Gilded</td><td>16.6667&#37;</td><td>18</td><td>18</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>SUPER|brie+</td><td>10.7438&#37;</td><td>363</td><td>363</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Brie</td><td>5.0000&#37;</td><td>40</td><td>40</td>                                          </tr>
+                                                                                </table>
+                                    </td>
+                                </tr>
+                                                        </table>
+                            </div>
+                        </div>
+                    </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- nested collapse -->
+<div class="panel-group col-md-6 col-lg-4" id="accordion137">
+    <div class="panel panel-primary">
+        <div class="panel-heading">
+            <a class="btn bg-info" data-toggle="collapse" data-parent="#accordion137" href="#collapseThree37">
+                Tournament Hall (1)            </a>
+        </div>
+        <div id="collapseThree37" class="panel-collapse collapse">
+            <div class="panel-body">
+                <div class="panel-group" id="accordion237">
+                                        <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="btn btn-default" data-toggle="collapse" data-parent="#accordion237" href="#collapseThreeOne37---">
+                                  --- (1)                                </a>
+                            </h4>
+                        </div>
+                        <div id="collapseThreeOne37---" class="panel-collapse collapse in">
+                            <div class="table-responsive">
+                            <table class="table table-bordered" style="margin:0;">
+                                                            <tr>
+                                    <td>
+                                                                                <a href="/loot.php?item=80" target="_blank">Brie Cheese</a><br/>
+                                        (<a href="https://mhwiki.hitgrab.com/wiki/index.php?search=Brie+Cheese" target="_blank">wiki</a>)
+                                    </td>
+                                    <td style="padding:0;">
+                                        <table class="table table-bordered table-condensed table-striped" style="margin:0;">
+                                          <tr>
+                                              <td class="text-center">
+                                                  Cheese
+                                              </td>
+                                              <td>Drop rate</td><td>Total Catches</td><td>Total Catches</td>                                          </tr>
+                                                                                    <tr>
+                                              <td>Brie</td><td>13.7931&#37;</td><td>145</td><td>146</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>SUPER|brie+</td><td>13.3333&#37;</td><td>60</td><td>60</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Gouda</td><td>4.2254&#37;</td><td>213</td><td>213</td>                                          </tr>
+                                                                                </table>
+                                    </td>
+                                </tr>
+                                                        </table>
+                            </div>
+                        </div>
+                    </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- nested collapse -->
+<div class="panel-group col-md-6 col-lg-4" id="accordion113">
+    <div class="panel panel-primary">
+        <div class="panel-heading">
+            <a class="btn bg-info" data-toggle="collapse" data-parent="#accordion113" href="#collapseThree13">
+                Harbour (1)            </a>
+        </div>
+        <div id="collapseThree13" class="panel-collapse collapse">
+            <div class="panel-body">
+                <div class="panel-group" id="accordion213">
+                                        <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="btn btn-default" data-toggle="collapse" data-parent="#accordion213" href="#collapseThreeOne13201">
+                                  No Bounty (1)                                </a>
+                            </h4>
+                        </div>
+                        <div id="collapseThreeOne13201" class="panel-collapse collapse ">
+                            <div class="table-responsive">
+                            <table class="table table-bordered" style="margin:0;">
+                                                            <tr>
+                                    <td>
+                                                                                <a href="/loot.php?item=80" target="_blank">Brie Cheese</a><br/>
+                                        (<a href="https://mhwiki.hitgrab.com/wiki/index.php?search=Brie+Cheese" target="_blank">wiki</a>)
+                                    </td>
+                                    <td style="padding:0;">
+                                        <table class="table table-bordered table-condensed table-striped" style="margin:0;">
+                                          <tr>
+                                              <td class="text-center">
+                                                  Cheese
+                                              </td>
+                                              <td>Drop rate</td><td>Total Catches</td><td>Total Catches</td>                                          </tr>
+                                                                                    <tr>
+                                              <td>Empowered SUPER|brie+</td><td>13.2075&#37;</td><td>53</td><td>53</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>SUPER|brie+</td><td>7.6453&#37;</td><td>327</td><td>327</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Brie</td><td>5.8442&#37;</td><td>154</td><td>163</td>                                          </tr>
+                                                                                </table>
+                                    </td>
+                                </tr>
+                                                        </table>
+                            </div>
+                        </div>
+                    </div>
+                                        <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="btn btn-default" data-toggle="collapse" data-parent="#accordion213" href="#collapseThreeOne13182">
+                                  On Bounty (1)                                </a>
+                            </h4>
+                        </div>
+                        <div id="collapseThreeOne13182" class="panel-collapse collapse ">
+                            <div class="table-responsive">
+                            <table class="table table-bordered" style="margin:0;">
+                                                            <tr>
+                                    <td>
+                                                                                <a href="/loot.php?item=80" target="_blank">Brie Cheese</a><br/>
+                                        (<a href="https://mhwiki.hitgrab.com/wiki/index.php?search=Brie+Cheese" target="_blank">wiki</a>)
+                                    </td>
+                                    <td style="padding:0;">
+                                        <table class="table table-bordered table-condensed table-striped" style="margin:0;">
+                                          <tr>
+                                              <td class="text-center">
+                                                  Cheese
+                                              </td>
+                                              <td>Drop rate</td><td>Total Catches</td><td>Total Catches</td>                                          </tr>
+                                                                                    <tr>
+                                              <td>Brie</td><td>5.2239&#37;</td><td>134</td><td>138</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>SUPER|brie+</td><td>5.1370&#37;</td><td>292</td><td>292</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Empowered SUPER|brie+</td><td>3.8462&#37;</td><td>52</td><td>52</td>                                          </tr>
+                                                                                </table>
+                                    </td>
+                                </tr>
+                                                        </table>
+                            </div>
+                        </div>
+                    </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- nested collapse -->
+<div class="panel-group col-md-6 col-lg-4" id="accordion118">
+    <div class="panel panel-primary">
+        <div class="panel-heading">
+            <a class="btn bg-info" data-toggle="collapse" data-parent="#accordion118" href="#collapseThree18">
+                Meadow (1)            </a>
+        </div>
+        <div id="collapseThree18" class="panel-collapse collapse">
+            <div class="panel-body">
+                <div class="panel-group" id="accordion218">
+                                        <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="btn btn-default" data-toggle="collapse" data-parent="#accordion218" href="#collapseThreeOne18---">
+                                  --- (1)                                </a>
+                            </h4>
+                        </div>
+                        <div id="collapseThreeOne18---" class="panel-collapse collapse in">
+                            <div class="table-responsive">
+                            <table class="table table-bordered" style="margin:0;">
+                                                            <tr>
+                                    <td>
+                                                                                <a href="/loot.php?item=80" target="_blank">Brie Cheese</a><br/>
+                                        (<a href="https://mhwiki.hitgrab.com/wiki/index.php?search=Brie+Cheese" target="_blank">wiki</a>)
+                                    </td>
+                                    <td style="padding:0;">
+                                        <table class="table table-bordered table-condensed table-striped" style="margin:0;">
+                                          <tr>
+                                              <td class="text-center">
+                                                  Cheese
+                                              </td>
+                                              <td>Drop rate</td><td>Total Catches</td><td>Total Catches</td>                                          </tr>
+                                                                                    <tr>
+                                              <td>SUPER|brie+</td><td>12.6697&#37;</td><td>221</td><td>221</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Marble</td><td>9.0323&#37;</td><td>155</td><td>168</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Swiss</td><td>2.4691&#37;</td><td>81</td><td>87</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Brie</td><td>2.0253&#37;</td><td>395</td><td>399</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Gouda</td><td>1.6949&#37;</td><td>590</td><td>595</td>                                          </tr>
+                                                                                </table>
+                                    </td>
+                                </tr>
+                                                        </table>
+                            </div>
+                        </div>
+                    </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- nested collapse -->
+<div class="panel-group col-md-6 col-lg-4" id="accordion129">
+    <div class="panel panel-primary">
+        <div class="panel-heading">
+            <a class="btn bg-info" data-toggle="collapse" data-parent="#accordion129" href="#collapseThree29">
+                Training Grounds (1)            </a>
+        </div>
+        <div id="collapseThree29" class="panel-collapse collapse">
+            <div class="panel-body">
+                <div class="panel-group" id="accordion229">
+                                        <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="btn btn-default" data-toggle="collapse" data-parent="#accordion229" href="#collapseThreeOne29---">
+                                  --- (1)                                </a>
+                            </h4>
+                        </div>
+                        <div id="collapseThreeOne29---" class="panel-collapse collapse in">
+                            <div class="table-responsive">
+                            <table class="table table-bordered" style="margin:0;">
+                                                            <tr>
+                                    <td>
+                                                                                <a href="/loot.php?item=80" target="_blank">Brie Cheese</a><br/>
+                                        (<a href="https://mhwiki.hitgrab.com/wiki/index.php?search=Brie+Cheese" target="_blank">wiki</a>)
+                                    </td>
+                                    <td style="padding:0;">
+                                        <table class="table table-bordered table-condensed table-striped" style="margin:0;">
+                                          <tr>
+                                              <td class="text-center">
+                                                  Cheese
+                                              </td>
+                                              <td>Drop rate</td><td>Total Catches</td><td>Total Catches</td>                                          </tr>
+                                                                                    <tr>
+                                              <td>Gouda</td><td>1.7293&#37;</td><td>1330</td><td>1334</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Brie</td><td>0.9901&#37;</td><td>404</td><td>462</td>                                          </tr>
+                                                                                </table>
+                                    </td>
+                                </tr>
+                                                        </table>
+                            </div>
+                        </div>
+                    </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- nested collapse -->
+<div class="panel-group col-md-6 col-lg-4" id="accordion117">
+    <div class="panel panel-primary">
+        <div class="panel-heading">
+            <a class="btn bg-info" data-toggle="collapse" data-parent="#accordion117" href="#collapseThree17">
+                Lagoon (1)            </a>
+        </div>
+        <div id="collapseThree17" class="panel-collapse collapse">
+            <div class="panel-body">
+                <div class="panel-group" id="accordion217">
+                                        <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="btn btn-default" data-toggle="collapse" data-parent="#accordion217" href="#collapseThreeOne17---">
+                                  --- (1)                                </a>
+                            </h4>
+                        </div>
+                        <div id="collapseThreeOne17---" class="panel-collapse collapse in">
+                            <div class="table-responsive">
+                            <table class="table table-bordered" style="margin:0;">
+                                                            <tr>
+                                    <td>
+                                                                                <a href="/loot.php?item=80" target="_blank">Brie Cheese</a><br/>
+                                        (<a href="https://mhwiki.hitgrab.com/wiki/index.php?search=Brie+Cheese" target="_blank">wiki</a>)
+                                    </td>
+                                    <td style="padding:0;">
+                                        <table class="table table-bordered table-condensed table-striped" style="margin:0;">
+                                          <tr>
+                                              <td class="text-center">
+                                                  Cheese
+                                              </td>
+                                              <td>Drop rate</td><td>Total Catches</td><td>Total Catches</td>                                          </tr>
+                                                                                    <tr>
+                                              <td>Wicked Gnarly</td><td>1.0011&#37;</td><td>2797</td><td>3000</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Gnarled</td><td>0.9281&#37;</td><td>1293</td><td>1382</td>                                          </tr>
+                                                                                </table>
+                                    </td>
+                                </tr>
+                                                        </table>
+                            </div>
+                        </div>
+                    </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- nested collapse -->
+<div class="panel-group col-md-6 col-lg-4" id="accordion149">
+    <div class="panel panel-primary">
+        <div class="panel-heading">
+            <a class="btn bg-info" data-toggle="collapse" data-parent="#accordion149" href="#collapseThree49">
+                Whisker Woods Rift (1)            </a>
+        </div>
+        <div id="collapseThree49" class="panel-collapse collapse">
+            <div class="panel-body">
+                <div class="panel-group" id="accordion249">
+                                        <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="btn btn-default" data-toggle="collapse" data-parent="#accordion249" href="#collapseThreeOne49125">
+                                  DL 50 (1)                                </a>
+                            </h4>
+                        </div>
+                        <div id="collapseThreeOne49125" class="panel-collapse collapse ">
+                            <div class="table-responsive">
+                            <table class="table table-bordered" style="margin:0;">
+                                                            <tr>
+                                    <td>
+                                                                                <a href="/loot.php?item=1639" target="_blank">Rift Cherries</a><br/>
+                                        (<a href="https://mhwiki.hitgrab.com/wiki/index.php?search=Rift+Cherries" target="_blank">wiki</a>)
+                                    </td>
+                                    <td style="padding:0;">
+                                        <table class="table table-bordered table-condensed table-striped" style="margin:0;">
+                                          <tr>
+                                              <td class="text-center">
+                                                  Cheese
+                                              </td>
+                                              <td>Drop rate</td><td>Total Catches</td><td>Total Catches</td>                                          </tr>
+                                                                                    <tr>
+                                              <td>Lactrodectus Lancashire</td><td>99.8629&#37;</td><td>4375</td><td>4415</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Marble String</td><td>83.3333&#37;</td><td>6</td><td>6</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Swiss String</td><td>81.2500&#37;</td><td>16</td><td>16</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Magical String</td><td>63.7896&#37;</td><td>1483</td><td>1600</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Brie String</td><td>58.0968&#37;</td><td>599</td><td>686</td>                                          </tr>
+                                                                                </table>
+                                    </td>
+                                </tr>
+                                                        </table>
+                            </div>
+                        </div>
+                    </div>
+                                        <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="btn btn-default" data-toggle="collapse" data-parent="#accordion249" href="#collapseThreeOne49124">
+                                  CC 50 (1)                                </a>
+                            </h4>
+                        </div>
+                        <div id="collapseThreeOne49124" class="panel-collapse collapse ">
+                            <div class="table-responsive">
+                            <table class="table table-bordered" style="margin:0;">
+                                                            <tr>
+                                    <td>
+                                                                                <a href="/loot.php?item=1639" target="_blank">Rift Cherries</a><br/>
+                                        (<a href="https://mhwiki.hitgrab.com/wiki/index.php?search=Rift+Cherries" target="_blank">wiki</a>)
+                                    </td>
+                                    <td style="padding:0;">
+                                        <table class="table table-bordered table-condensed table-striped" style="margin:0;">
+                                          <tr>
+                                              <td class="text-center">
+                                                  Cheese
+                                              </td>
+                                              <td>Drop rate</td><td>Total Catches</td><td>Total Catches</td>                                          </tr>
+                                                                                    <tr>
+                                              <td>Lactrodectus Lancashire</td><td>99.9293&#37;</td><td>4245</td><td>4282</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Marble String</td><td>83.3333&#37;</td><td>6</td><td>6</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Swiss String</td><td>72.2222&#37;</td><td>18</td><td>19</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Magical String</td><td>62.6337&#37;</td><td>1496</td><td>1621</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Brie String</td><td>56.9024&#37;</td><td>594</td><td>650</td>                                          </tr>
+                                                                                </table>
+                                    </td>
+                                </tr>
+                                                        </table>
+                            </div>
+                        </div>
+                    </div>
+                                        <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="btn btn-default" data-toggle="collapse" data-parent="#accordion249" href="#collapseThreeOne49120">
+                                  GGT 50 (1)                                </a>
+                            </h4>
+                        </div>
+                        <div id="collapseThreeOne49120" class="panel-collapse collapse ">
+                            <div class="table-responsive">
+                            <table class="table table-bordered" style="margin:0;">
+                                                            <tr>
+                                    <td>
+                                                                                <a href="/loot.php?item=1639" target="_blank">Rift Cherries</a><br/>
+                                        (<a href="https://mhwiki.hitgrab.com/wiki/index.php?search=Rift+Cherries" target="_blank">wiki</a>)
+                                    </td>
+                                    <td style="padding:0;">
+                                        <table class="table table-bordered table-condensed table-striped" style="margin:0;">
+                                          <tr>
+                                              <td class="text-center">
+                                                  Cheese
+                                              </td>
+                                              <td>Drop rate</td><td>Total Catches</td><td>Total Catches</td>                                          </tr>
+                                                                                    <tr>
+                                              <td>Lactrodectus Lancashire</td><td>100.0000&#37;</td><td>4190</td><td>4226</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Marble String</td><td>83.3333&#37;</td><td>6</td><td>7</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Swiss String</td><td>72.2222&#37;</td><td>18</td><td>18</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Magical String</td><td>64.3002&#37;</td><td>1479</td><td>1586</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Brie String</td><td>57.3356&#37;</td><td>593</td><td>676</td>                                          </tr>
+                                                                                </table>
+                                    </td>
+                                </tr>
+                                                        </table>
+                            </div>
+                        </div>
+                    </div>
+                                        <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="btn btn-default" data-toggle="collapse" data-parent="#accordion249" href="#collapseThreeOne49119">
+                                  DL 0-24 (1)                                </a>
+                            </h4>
+                        </div>
+                        <div id="collapseThreeOne49119" class="panel-collapse collapse ">
+                            <div class="table-responsive">
+                            <table class="table table-bordered" style="margin:0;">
+                                                            <tr>
+                                    <td>
+                                                                                <a href="/loot.php?item=1639" target="_blank">Rift Cherries</a><br/>
+                                        (<a href="https://mhwiki.hitgrab.com/wiki/index.php?search=Rift+Cherries" target="_blank">wiki</a>)
+                                    </td>
+                                    <td style="padding:0;">
+                                        <table class="table table-bordered table-condensed table-striped" style="margin:0;">
+                                          <tr>
+                                              <td class="text-center">
+                                                  Cheese
+                                              </td>
+                                              <td>Drop rate</td><td>Total Catches</td><td>Total Catches</td>                                          </tr>
+                                                                                    <tr>
+                                              <td>Magical String</td><td>6.9074&#37;</td><td>1274</td><td>1374</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Swiss String</td><td>4.8485&#37;</td><td>165</td><td>175</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Brie String</td><td>4.1453&#37;</td><td>11676</td><td>12296</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Marble String</td><td>2.1739&#37;</td><td>92</td><td>95</td>                                          </tr>
+                                                                                </table>
+                                    </td>
+                                </tr>
+                                                        </table>
+                            </div>
+                        </div>
+                    </div>
+                                        <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="btn btn-default" data-toggle="collapse" data-parent="#accordion249" href="#collapseThreeOne49122">
+                                  GGT 0-24 (1)                                </a>
+                            </h4>
+                        </div>
+                        <div id="collapseThreeOne49122" class="panel-collapse collapse ">
+                            <div class="table-responsive">
+                            <table class="table table-bordered" style="margin:0;">
+                                                            <tr>
+                                    <td>
+                                                                                <a href="/loot.php?item=1639" target="_blank">Rift Cherries</a><br/>
+                                        (<a href="https://mhwiki.hitgrab.com/wiki/index.php?search=Rift+Cherries" target="_blank">wiki</a>)
+                                    </td>
+                                    <td style="padding:0;">
+                                        <table class="table table-bordered table-condensed table-striped" style="margin:0;">
+                                          <tr>
+                                              <td class="text-center">
+                                                  Cheese
+                                              </td>
+                                              <td>Drop rate</td><td>Total Catches</td><td>Total Catches</td>                                          </tr>
+                                                                                    <tr>
+                                              <td>Magical String</td><td>6.7480&#37;</td><td>1230</td><td>1320</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Swiss String</td><td>4.4693&#37;</td><td>179</td><td>190</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Brie String</td><td>4.2055&#37;</td><td>11152</td><td>11752</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Marble String</td><td>3.2258&#37;</td><td>62</td><td>63</td>                                          </tr>
+                                                                                </table>
+                                    </td>
+                                </tr>
+                                                        </table>
+                            </div>
+                        </div>
+                    </div>
+                                        <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="btn btn-default" data-toggle="collapse" data-parent="#accordion249" href="#collapseThreeOne49117">
+                                  CC 0-24 (1)                                </a>
+                            </h4>
+                        </div>
+                        <div id="collapseThreeOne49117" class="panel-collapse collapse ">
+                            <div class="table-responsive">
+                            <table class="table table-bordered" style="margin:0;">
+                                                            <tr>
+                                    <td>
+                                                                                <a href="/loot.php?item=1639" target="_blank">Rift Cherries</a><br/>
+                                        (<a href="https://mhwiki.hitgrab.com/wiki/index.php?search=Rift+Cherries" target="_blank">wiki</a>)
+                                    </td>
+                                    <td style="padding:0;">
+                                        <table class="table table-bordered table-condensed table-striped" style="margin:0;">
+                                          <tr>
+                                              <td class="text-center">
+                                                  Cheese
+                                              </td>
+                                              <td>Drop rate</td><td>Total Catches</td><td>Total Catches</td>                                          </tr>
+                                                                                    <tr>
+                                              <td>Magical String</td><td>7.0681&#37;</td><td>1146</td><td>1233</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Swiss String</td><td>5.0562&#37;</td><td>178</td><td>188</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Brie String</td><td>4.3452&#37;</td><td>11714</td><td>12402</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Marble String</td><td>2.2472&#37;</td><td>89</td><td>93</td>                                          </tr>
+                                                                                </table>
+                                    </td>
+                                </tr>
+                                                        </table>
+                            </div>
+                        </div>
+                    </div>
+                                        <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="btn btn-default" data-toggle="collapse" data-parent="#accordion249" href="#collapseThreeOne49118">
+                                  GGT 25-49 (1)                                </a>
+                            </h4>
+                        </div>
+                        <div id="collapseThreeOne49118" class="panel-collapse collapse ">
+                            <div class="table-responsive">
+                            <table class="table table-bordered" style="margin:0;">
+                                                            <tr>
+                                    <td>
+                                                                                <a href="/loot.php?item=1639" target="_blank">Rift Cherries</a><br/>
+                                        (<a href="https://mhwiki.hitgrab.com/wiki/index.php?search=Rift+Cherries" target="_blank">wiki</a>)
+                                    </td>
+                                    <td style="padding:0;">
+                                        <table class="table table-bordered table-condensed table-striped" style="margin:0;">
+                                          <tr>
+                                              <td class="text-center">
+                                                  Cheese
+                                              </td>
+                                              <td>Drop rate</td><td>Total Catches</td><td>Total Catches</td>                                          </tr>
+                                                                                    <tr>
+                                              <td>Lactrodectus Lancashire</td><td>94.1176&#37;</td><td>272</td><td>281</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Magical String</td><td>7.8913&#37;</td><td>773</td><td>831</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Brie String</td><td>4.5187&#37;</td><td>3054</td><td>3220</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Marble String</td><td>3.7037&#37;</td><td>54</td><td>56</td>                                          </tr>
+                                                                                </table>
+                                    </td>
+                                </tr>
+                                                        </table>
+                            </div>
+                        </div>
+                    </div>
+                                        <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="btn btn-default" data-toggle="collapse" data-parent="#accordion249" href="#collapseThreeOne49121">
+                                  CC 25-49 (1)                                </a>
+                            </h4>
+                        </div>
+                        <div id="collapseThreeOne49121" class="panel-collapse collapse ">
+                            <div class="table-responsive">
+                            <table class="table table-bordered" style="margin:0;">
+                                                            <tr>
+                                    <td>
+                                                                                <a href="/loot.php?item=1639" target="_blank">Rift Cherries</a><br/>
+                                        (<a href="https://mhwiki.hitgrab.com/wiki/index.php?search=Rift+Cherries" target="_blank">wiki</a>)
+                                    </td>
+                                    <td style="padding:0;">
+                                        <table class="table table-bordered table-condensed table-striped" style="margin:0;">
+                                          <tr>
+                                              <td class="text-center">
+                                                  Cheese
+                                              </td>
+                                              <td>Drop rate</td><td>Total Catches</td><td>Total Catches</td>                                          </tr>
+                                                                                    <tr>
+                                              <td>Lactrodectus Lancashire</td><td>94.0092&#37;</td><td>217</td><td>225</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Magical String</td><td>9.1667&#37;</td><td>840</td><td>883</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Marble String</td><td>7.4074&#37;</td><td>27</td><td>27</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Brie String</td><td>4.0145&#37;</td><td>2491</td><td>2596</td>                                          </tr>
+                                                                                </table>
+                                    </td>
+                                </tr>
+                                                        </table>
+                            </div>
+                        </div>
+                    </div>
+                                        <div class="panel panel-default">
+                        <div class="panel-heading">
+                            <h4 class="panel-title">
+                                <a class="btn btn-default" data-toggle="collapse" data-parent="#accordion249" href="#collapseThreeOne49123">
+                                  DL 25-49 (1)                                </a>
+                            </h4>
+                        </div>
+                        <div id="collapseThreeOne49123" class="panel-collapse collapse ">
+                            <div class="table-responsive">
+                            <table class="table table-bordered" style="margin:0;">
+                                                            <tr>
+                                    <td>
+                                                                                <a href="/loot.php?item=1639" target="_blank">Rift Cherries</a><br/>
+                                        (<a href="https://mhwiki.hitgrab.com/wiki/index.php?search=Rift+Cherries" target="_blank">wiki</a>)
+                                    </td>
+                                    <td style="padding:0;">
+                                        <table class="table table-bordered table-condensed table-striped" style="margin:0;">
+                                          <tr>
+                                              <td class="text-center">
+                                                  Cheese
+                                              </td>
+                                              <td>Drop rate</td><td>Total Catches</td><td>Total Catches</td>                                          </tr>
+                                                                                    <tr>
+                                              <td>Lactrodectus Lancashire</td><td>88.5057&#37;</td><td>87</td><td>92</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Magical String</td><td>8.4138&#37;</td><td>725</td><td>763</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Marble String</td><td>8.3333&#37;</td><td>24</td><td>25</td>                                          </tr>
+                                                                                  <tr>
+                                              <td>Brie String</td><td>4.5563&#37;</td><td>2524</td><td>2666</td>                                          </tr>
+                                                                                </table>
+                                    </td>
+                                </tr>
+                                                        </table>
+                            </div>
+                        </div>
+                    </div>
+                                    </div>
+            </div>
+        </div>
+    </div>
+</div>
+</div><!-- helper Form -->
+<form novalidate name="item_list_form" method="post" action="/scavhelper.php">
+    <div class="form-group row col-md-6 col-md-offset-3 col-sm-8 col-sm-offset-2">
+        <h2><i class="glyphicon glyphicon-pencil"></i> Items</h2>
+        <textarea rows="10" class="form-control input-lg" placeholder="Copy map items list here..." required name="items" id="items"
+          >Brie Cheese
+Rift Cherries</textarea>
+    </div>
+    <div class="form-group row">
+        <button type="submit" class="btn btn-lg btn-primary col-xs-4 col-xs-offset-1 col-sm-2 col-sm-offset-3">Search</button>
+        <button type="button" id="reset" class="btn btn-lg btn-danger col-xs-4 col-xs-offset-2 col-sm-2 col-sm-offset-2">Reset</button>
+    </div>
+</form>
+<br/>
+    <p class="text-center">For more info, copy of the data, or if you want to help with data gathering, please look <a href="/">here</a>.
+    <br/>Or click <a href="donations.php">here</a> to show your support through a donation.</p>
+  </div></br>
+<div id="loader" class="loader"></div>
+<noscript id="deferred-styles">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.css" integrity="sha512-aOG0c6nPNzGk+5zjwyJaoRUgCdOrfSDhmMID2u4+OIslr0GjpLKo7Xm0Ao3xmpM4T8AmIouRkqwj1nrdVsLKEQ==" crossorigin="anonymous" />
+
+    
+    <link rel="stylesheet" type="text/css" href="styles/common.css">
+</noscript>
+<script>
+  var loadDeferredStyles = function() {
+    var addStylesNode = document.getElementById("deferred-styles");
+    var replacement = document.createElement("div");
+    replacement.innerHTML = addStylesNode.textContent;
+    document.body.appendChild(replacement)
+    addStylesNode.parentElement.removeChild(addStylesNode);
+  };
+  var raf = requestAnimationFrame || mozRequestAnimationFrame ||
+      webkitRequestAnimationFrame || msRequestAnimationFrame;
+  if (raf) raf(function() { window.setTimeout(loadDeferredStyles, 0); });
+  else window.addEventListener('load', loadDeferredStyles);
+</script>
+</body>
+</html>

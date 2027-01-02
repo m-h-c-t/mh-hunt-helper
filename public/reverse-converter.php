@@ -1,9 +1,9 @@
 <?php
-    $title = "MHCT Reverse Converter";
-    // $css = "styles/loot.css";
-    $js = "scripts/reverse-converter.js";
-    $load_datatable_libraries = true;
-    require_once "common-header.php";
+$title = "MHCT Reverse Converter";
+// $css = "styles/loot.css";
+$js = "scripts/reverse-converter.js";
+$load_datatable_libraries = true;
+require_once "common-header.php";
 ?>
 
         <input id="item_type" type="hidden" value="item">

@@ -18,7 +18,9 @@
                                 </a>
                             </h4>
                         </div>
-                        <div id="collapseThreeOne<?php echo $location_id . $stage_id; ?>" class="panel-collapse collapse <?php if (count($result['stages']) == 1) { echo "in"; } ?>">
+                        <div id="collapseThreeOne<?php echo $location_id . $stage_id; ?>" class="panel-collapse collapse <?php if (count($result['stages']) == 1) {
+                            echo "in";
+                        } ?>">
                             <div class="table-responsive">
                             <table class="table table-bordered" style="margin:0;">
                             <?php foreach ($stage_result['items'] as $item_id => $item_result) { ?>
@@ -34,11 +36,15 @@
                                               <td class="text-center">
                                                   Cheese
                                               </td>
-                                              <?php foreach($column_titles as $title) { echo "<td>$title</td>"; } ?>
+                                              <?php foreach ($column_titles as $title) {
+                                                  echo "<td>$title</td>";
+                                              } ?>
                                           </tr>
                                           <?php foreach ($item_result['cheese'] as $cheese_result) { ?>
                                           <tr>
-                                              <?php foreach ($result_column_names as $column_name => $suffix) { echo "<td>" . htmlspecialchars((string) $cheese_result[$column_name]) . "$suffix</td>"; } ?>
+                                              <?php foreach ($result_column_names as $column_name => $suffix) {
+                                                  echo "<td>" . htmlspecialchars((string) $cheese_result[$column_name]) . "$suffix</td>";
+                                              } ?>
                                           </tr>
                                         <?php } ?>
                                         </table>

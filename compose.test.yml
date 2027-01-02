@@ -1,0 +1,69 @@
+# Contract-test stack (Phase 0). Usage:
+#   docker compose -f compose.test.yml up --build --wait app mysql redis giveaway-stub
+#   docker compose -f compose.test.yml run --rm tests [vendor/bin/pest <args>]
+name: mhct-test
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: tests/stack/app.dockerfile
+    volumes:
+      - state:/state
+    depends_on:
+      mysql:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "-o", "/dev/null", "http://localhost:8080/faq.php"]
+      interval: 3s
+      timeout: 5s
+      retries: 40
+
+  # Legacy uuid.php uses `new Predis\Client()`, i.e. 127.0.0.1:6379 inside the app container,
+  # so Redis shares the app's network namespace. Tests reach it as app:6379.
+  redis:
+    image: redis:7-alpine
+    network_mode: service:app
+    depends_on:
+      - app
+
+  mysql:
+    image: mysql:8.0
+    # The data is disposable, so skip the per-commit disk syncs: the fixtures are ~20k single-row
+    # inserts, and syncing each one can take longer than the healthcheck allows.
+    command: ["--event-scheduler=OFF", "--skip-log-bin", "--innodb-flush-log-at-trx-commit=0", "--innodb-doublewrite=0"]
+    environment:
+      MYSQL_ROOT_PASSWORD: test
+    volumes:
+      - ./tests/stack/mysql-init:/docker-entrypoint-initdb.d:ro
+      - ./database/schema:/fixtures/schema:ro
+      - ./tests/fixtures:/fixtures/tests:ro
+    healthcheck:
+      # TCP ping only succeeds after the init scripts finish (init runs with networking off).
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1", "-uroot", "-ptest"]
+      interval: 3s
+      timeout: 5s
+      retries: 100
+
+  giveaway-stub:
+    image: php:8.5-cli
+    user: "33:33"
+    command: ["php", "-S", "0.0.0.0:8000", "-t", "/stub"]
+    volumes:
+      - ./tests/stack/giveaway-stub:/stub:ro
+      - state:/state
+
+  tests:
+    image: serversideup/php:8.5-cli
+    working_dir: /app
+    volumes:
+      - .:/app
+      - state:/state
+    depends_on:
+      - app
+      - redis
+      - giveaway-stub
+    command: ["sh", "-c", "composer install --no-interaction --no-progress && vendor/bin/pest"]
+
+volumes:
+  state:

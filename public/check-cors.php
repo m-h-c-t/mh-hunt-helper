@@ -6,7 +6,7 @@
 // CORS check
 $intake_cors_whitelist = [
     'https://www.mousehuntgame.com',
-    'http://www.mousehuntgame.com'
+    'http://www.mousehuntgame.com',
 ];
 
 if (!$_SERVER['HTTP_ORIGIN'] || !in_array($_SERVER['HTTP_ORIGIN'], $intake_cors_whitelist)) {

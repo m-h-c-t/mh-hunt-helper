@@ -11,7 +11,7 @@ require_once "db-connect.php";
 
 $query = $pdo->prepare("SELECT extension_version, SUM(count) as total_count
     FROM rejections GROUP BY extension_version ORDER BY extension_version DESC LIMIT 1");
-$query->execute(array());
+$query->execute([]);
 $results = $query->fetch();
 $max_ext_version = $results['extension_version'];
 $total_count = $results['total_count'];
@@ -24,7 +24,7 @@ $query_string = '
     WHERE r.extension_version = (?)
     ORDER BY count DESC';
 $query = $pdo->prepare($query_string);
-$query->execute(array($max_ext_version));
+$query->execute([$max_ext_version]);
 $results = $query->fetchAll(PDO::FETCH_ASSOC);
 
 

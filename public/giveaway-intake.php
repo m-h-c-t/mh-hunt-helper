@@ -7,7 +7,8 @@ if ($_POST['entry_timestamp'] >= $giveaway_start_time && $_POST['entry_timestamp
     recordGiveawayHunt($user_id, $_POST['entry_timestamp']);
 }
 
-function recordGiveawayHunt($hunter_id_hash = '', $timestamp = '') {
+function recordGiveawayHunt($hunter_id_hash = '', $timestamp = '')
+{
     global $giveaway_url, $giveaway_key;
     $url = $giveaway_url;
     $url .= '?user=' . $hunter_id_hash . '&ts=' . $timestamp;

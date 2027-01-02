@@ -2,13 +2,12 @@
 
 require_once "check-direct-access.php";
 
-if (!empty($_POST['mouse']) && $_POST['mouse'] == 'Frostwing Commander' && $_POST['location']['id'] == 39)
-{
-	sendResponse('success', "Thanks for the hunt info!");
+if (!empty($_POST['mouse']) && $_POST['mouse'] == 'Frostwing Commander' && $_POST['location']['id'] == 39) {
+    sendResponse('success', "Thanks for the hunt info!");
 }
 
 if (!empty($_POST['mouse']) && strpos($_POST['mouse'], 'Lucky me, a prize mouse wandered by') !== false) {
-	sendResponse('success', "Thanks for the hunt info!");
+    sendResponse('success', "Thanks for the hunt info!");
 }
 
 #check if still firing
@@ -27,8 +26,8 @@ if (!empty($_POST['stage']) && $_POST['location']['id'] == 51) {
         "Vault" =>      "Treasure 50+",
         "Library" =>    "Scholar 80+",
         "Manaforge" =>  "Tech 80+",
-        "Sanctum" =>    "Fealty 80+"
-        ];
+        "Sanctum" =>    "Fealty 80+",
+    ];
 
     foreach ($zokor_stages as $zname => $zstage) {
         if (strpos($_POST['stage'], $zname) !== false) {

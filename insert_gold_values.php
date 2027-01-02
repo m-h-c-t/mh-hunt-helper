@@ -1,21 +1,25 @@
 <?php
+
 require_once('public/config.php');
 require_once('public/db-connect.php');
 
 global $pdo_conv;
 
-function fetchDailyMarketValuesJson() {
+function fetchDailyMarketValuesJson()
+{
     global $query_user_agent, $markethunt_domain;
     $stream_context = stream_context_create([
         'http' => [
             'user_agent' => $query_user_agent,
-            'timeout' => 20 // 20 seconds
-        ]
+            'timeout' => 20, // 20 seconds
+        ],
     ]);
 
     $response = file_get_contents("https://$markethunt_domain/items", false, $stream_context);
 
-    if ($response === false) throw new RuntimeException("Failed to receive response from $markethunt_domain");
+    if ($response === false) {
+        throw new RuntimeException("Failed to receive response from $markethunt_domain");
+    }
 
     $response_data = json_decode($response, true, 512, JSON_THROW_ON_ERROR);
 
@@ -27,7 +31,8 @@ function fetchDailyMarketValuesJson() {
     return $data;
 }
 
-function setGoldValue($connection, int $item_id, int $gold_value) {
+function setGoldValue($connection, int $item_id, int $gold_value)
+{
     $insert_query = $connection->prepare('INSERT INTO item_markethunt (item_id, gold_value) 
         VALUES (:item_id, :gold_value) ON DUPLICATE KEY UPDATE gold_value = VALUES(gold_value)');
     $insert_query->execute([
@@ -43,7 +48,9 @@ $latest_sb_price = $daily_data[114]['price'];
 
 // Insert/update gold values from markethunt
 foreach ($daily_data as $item_id => $item_data) {
-    if ($item_data === NULL) continue;
+    if ($item_data === null) {
+        continue;
+    }
 
     setGoldValue($pdo_conv, $item_id, $item_data['price']);
 }
@@ -57,8 +64,8 @@ $query = $pdo_conv->prepare('SELECT item_id, gold_value, sb_value FROM item_mark
 $query->execute();
 
 while ($row = $query->fetch(PDO::FETCH_ASSOC)) {
-    $item_id = (int)$row['item_id'];
-    $gold_value = $row['gold_value'] === NULL ? NULL : intval($row['gold_value']);
+    $item_id = (int) $row['item_id'];
+    $gold_value = $row['gold_value'] === null ? null : intval($row['gold_value']);
 
     $update_query = $pdo_conv->prepare('UPDATE item_markethunt 
         SET sb_value = :sb_value 

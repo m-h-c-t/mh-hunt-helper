@@ -1,5 +1,6 @@
 <?php
-define('not_direct_access', TRUE);
+
+define('not_direct_access', true);
 
 require_once "send_response.php";
 
@@ -30,4 +31,3 @@ require_once "hunt-intake.php";
 require_once "giveaway-intake.php";
 
 sendResponse('success', "Thanks for the hunt info!");
-

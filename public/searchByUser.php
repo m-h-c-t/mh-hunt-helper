@@ -1,10 +1,10 @@
 <?php
-    $title = "MHCT User History";
-    // $css = "styles/loot.css";
-    // $js = "scripts/attraction.js";
-    $fluid_container = true;
-    $load_datatable_libraries = true;
-    require_once "common-header.php";
+$title = "MHCT User History";
+// $css = "styles/loot.css";
+// $js = "scripts/attraction.js";
+$fluid_container = true;
+$load_datatable_libraries = true;
+require_once "common-header.php";
 
 if (empty($_GET['hunter_id'])) {
     print "<b>PLEASE SPECIFY A VALID USER ID</b>";
@@ -14,13 +14,13 @@ if (empty($_GET['hunter_id'])) {
 
 $_REQUEST['hunter_id_hash'] = $_GET['hunter_id'];
 
-define('not_direct_access', TRUE);
+define('not_direct_access', true);
 require_once "config.php";
 require_once "db-connect.php";
 require_once "check-userid.php";
 
 $query2 = $pdo->prepare("SELECT count(*) FROM hunts where user_id = ?");
-$query2->execute(array($user_id));
+$query2->execute([$user_id]);
 $count = $query2->fetchColumn();
 
 if (empty($count)) {
@@ -50,7 +50,7 @@ $query_string = '
     GROUP BY h.id
     ORDER BY timestamp DESC';
 $query = $pdo->prepare($query_string);
-$query->execute(array($user_id));
+$query->execute([$user_id]);
 $results = $query->fetchAll(PDO::FETCH_ASSOC);
 
 print '<div class="table-responsive"><table id="results_table" class="table table-striped table-bordered table-hover display"><thead>
