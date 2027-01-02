@@ -16,7 +16,8 @@ if (!empty($data)) {
     $data = json_decode($data);
 
     if (!empty($data->rh->location)) {
-        $location = htmlspecialchars($data->rh->location);
+        // rh_intake.php already encodes the quotes in a reported sighting, so don't encode them twice.
+        $location = htmlspecialchars($data->rh->location, double_encode: false);
     }
 
     if ($data->rh->last_seen != 0) {

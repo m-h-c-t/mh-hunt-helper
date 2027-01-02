@@ -96,6 +96,19 @@ it('escapes stored names in the Relic Hunter tracker', function () {
     expectEscaped($html, 'current', 'locations');
 });
 
+it('shows an apostrophe in the current Relic Hunter location', function (string $stored) {
+    State::writeJson('tracker', ['rh' => ['location' => $stored, 'last_seen' => 1762128000]]);
+    Db::insert('mhhunthelper', 'rh_tracker', ['date' => '2025-11-03', 'location_id' => 18]);
+
+    $html = body(Http::get('/rh-tracker.php', [], []));
+    preg_match('/Current RH Location: (.*?)\.<br/', $html, $heading);
+
+    expect(html_entity_decode($heading[1], ENT_QUOTES | ENT_HTML5))->toBe("Balack's Cove");
+})->with([
+    'sighting, encoded by rh_intake.php' => 'Balack&#39;s Cove',
+    'hint, stored as is' => "Balack's Cove",
+]);
+
 it('creates a user row when an unknown hunter is looked up', function () {
     Http::get('/searchByUser.php', ['hunter_id' => 'hash-unknown'], []);
 
