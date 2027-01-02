@@ -37,7 +37,8 @@ it('applies the time filter whitelist to mouse rates', function (string $filter)
 })->with(['valid' => '3_months', 'all_time' => 'all_time', 'not whitelisted' => "zz'; DROP TABLE mice; --"]);
 
 it('applies min_hunts to mouse rates', function () {
-    expect(Snapshot::of(Http::get('/searchByItem.php', ['item_type' => 'mouse', 'item_id' => '214', 'min_hunts' => '5'], [])))->toMatchSnapshot();
+    // The fixture's smallest row has exactly 8 hunts, and the limit is exclusive, so only that row drops out.
+    expect(Snapshot::of(Http::get('/searchByItem.php', ['item_type' => 'mouse', 'item_id' => '214', 'min_hunts' => '8'], [])))->toMatchSnapshot();
 });
 
 it('applies the time filter to loot rates', function () {

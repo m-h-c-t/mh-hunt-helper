@@ -33,6 +33,10 @@ final class Intake
 
     private static function headers(): array
     {
-        return ['Origin' => Http::ORIGIN, 'X-Requested-By' => 'MHCT/' . self::EXTENSION_VERSION];
+        return [
+            'Origin' => Http::ORIGIN,
+            'Accept' => 'application/json',
+            'X-Requested-By' => 'MHCT/' . self::EXTENSION_VERSION,
+        ];
     }
 }

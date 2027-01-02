@@ -33,11 +33,17 @@ else
     dump() { docker run --rm -i -e MYSQL_PWD mysql:8.4 mysqldump "${args[@]}"; }
 fi
 
+# Replace $out only after the whole export succeeds, so a failure keeps the existing baseline.
+tmp=$(mktemp "$out.XXXXXX")
+trap 'rm -f "$tmp"' EXIT
+
 dump \
     | sed -E \
         -e 's/ AUTO_INCREMENT=[0-9]+//' \
         -e 's#/\*!50013 DEFINER=[^*]* SQL SECURITY DEFINER \*/##' \
         -e 's/DEFINER=`[^`]*`@`[^`]*` ?//g' \
-    > "$out"
+    > "$tmp"
+chmod 644 "$tmp"
+mv "$tmp" "$out"
 
 echo "Wrote $out ($(grep -c 'CREATE TABLE' "$out") tables)" >&2
