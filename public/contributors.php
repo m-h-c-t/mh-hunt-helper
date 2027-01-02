@@ -1,6 +1,6 @@
 <?php
-    $title = "MHCT Contributors";
-    require_once "common-header.php";
+$title = "MHCT Contributors";
+require_once "common-header.php";
 ?>
 <div class="container">
     <h3>Special thanks to all the contributors and sponsors. We could not have made it without you.<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="red" class="bi bi-balloon-heart-fill" viewBox="0 0 16 16">

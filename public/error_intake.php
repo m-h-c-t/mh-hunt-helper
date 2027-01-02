@@ -1,6 +1,6 @@
 <?php
 
-define('not_direct_access', TRUE);
+define('not_direct_access', true);
 require_once "check-cors.php";
 require_once "uuid.php";
 require_once "check-ban.php";
@@ -17,7 +17,8 @@ if (!isset($_POST['issues']) || !isset($_POST['url']) || !isset($_POST['context'
 recordErrorsInFile();
 sendResponse('success', "Thanks for the hunt info!");
 
-function recordErrorsInFile($limit = 250) {
+function recordErrorsInFile($limit = 250)
+{
     $timestamp = $_POST['entry_timestamp'];
     $issuesRaw = $_POST['issues'];
     $contextRaw = $_POST['context'];

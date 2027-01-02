@@ -1,6 +1,6 @@
 <?php
-  $title = "MHCT FAQ";
-  require_once "common-header.php";
+$title = "MHCT FAQ";
+require_once "common-header.php";
 ?>
 
   <div class="panel panel-default">

@@ -1,9 +1,9 @@
 <?php
-    $title = "MHCT Reverse Mapper";
-    // $css = "styles/loot.css";
-    $js = "scripts/reverse-mapper.js";
-    $load_datatable_libraries = true;
-    require_once "common-header.php";
+$title = "MHCT Reverse Mapper";
+// $css = "styles/loot.css";
+$js = "scripts/reverse-mapper.js";
+$load_datatable_libraries = true;
+require_once "common-header.php";
 ?>
 
         <input id="item_type" type="hidden" value="loot">

@@ -18,3 +18,11 @@ errors.json
 countdown-settings.php
 versions.txt
 /vendor
+/.phpunit.cache
+/.php-cs-fixer.cache
+
+# Test-stack stand-ins for the gitignored production files above (Tests\ uses these, never real config).
+!tests/stack/config.php
+!tests/stack/check-ban.php
+!tests/stack/countdown-settings.php
+!tests/stack/versions.txt

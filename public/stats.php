@@ -1,4 +1,5 @@
 <?php
+
 require_once "config.php";
 require_once "db-connect.php";
 
@@ -12,7 +13,7 @@ END;
 $query = $pdo->prepare('SELECT * FROM stats ORDER BY sort ASC');
 $query->execute();
 $first_row = true;
-while ( $row = $query->fetch(PDO::FETCH_ASSOC)) {
+while ($row = $query->fetch(PDO::FETCH_ASSOC)) {
     $table_row = "<tr><td>$row[display_name]</td><td>$row[value]";
     if ($first_row) {
         $table_row .= ' - Thank you! :)';
@@ -39,7 +40,7 @@ END;
 
 $query = $pdo->prepare('SELECT hunts FROM top_contributors ORDER BY hunts DESC');
 $query->execute();
-while ( $row = $query->fetch(PDO::FETCH_ASSOC)) {
+while ($row = $query->fetch(PDO::FETCH_ASSOC)) {
     echo "<tr><td>(private)</td><td>$row[hunts]</td></tr>";
 }
 

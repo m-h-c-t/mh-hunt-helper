@@ -1,14 +1,14 @@
 <?php
-    $title = "MHCT Looter";
-    $css = "styles/loot.css";
-    $js = "scripts/loot.js";
-    $load_datatable_libraries = true;
-    $fluid_container = true;
-    require_once "common-header.php";
+$title = "MHCT Looter";
+$css = "styles/loot.css";
+$js = "scripts/loot.js";
+$load_datatable_libraries = true;
+$fluid_container = true;
+require_once "common-header.php";
 ?>
         <form id="search_options">
-        <input id="prev_item" type="hidden" value="<?php (!empty($_GET['item']) ? print $_GET['item'] : '' ) ?>">
-        <input id="prev_timefilter" type="hidden" value="<?php (!empty($_GET['timefilter']) ? print $_GET['timefilter'] : 'all' ) ?>">
+        <input id="prev_item" type="hidden" value="<?php (!empty($_GET['item']) ? print $_GET['item'] : '') ?>">
+        <input id="prev_timefilter" type="hidden" value="<?php (!empty($_GET['timefilter']) ? print $_GET['timefilter'] : 'all') ?>">
         <div class="input-group col-sm-6 col-sm-offset-3">
             <div class="input-group" style="width:100%">
                 <div class="input-group-addon"><strong>Loot:</strong></div>
@@ -20,11 +20,11 @@
                 <select class="form-control input-lg" id="timefilter" name="timefilter">
                     <?php
                         $silent = true;
-                        require_once "filters.php";
-                        foreach ($filters as $filter) {
-                            print '<option value="' . $filter['code_name'] . '">' . $filter['display_name'] . '</option>';
-                        }
-                    ?>
+require_once "filters.php";
+foreach ($filters as $filter) {
+    print '<option value="' . $filter['code_name'] . '">' . $filter['display_name'] . '</option>';
+}
+?>
                 </select>
             </div>
 

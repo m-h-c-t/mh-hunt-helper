@@ -1,5 +1,6 @@
 <?php
-define('not_direct_access', TRUE);
+
+define('not_direct_access', true);
 define('RESPONSE_INFO_TYPE', 'convertible');
 require_once "send_response.php";
 require_once "check-ban.php";
@@ -50,34 +51,34 @@ setPDOConv();
 
 // Record new entry
 $query = $pdo_conv->prepare('INSERT INTO entries (user_id, asset_hash, extension_version) VALUES (?, ?, ?)');
-$query->execute(array($user_id, $_POST['asset_package_hash'], $_POST['extension_version']));
+$query->execute([$user_id, $_POST['asset_package_hash'], $_POST['extension_version']]);
 $entry_id = $pdo_conv->lastInsertId();
 
 // Check for existing convertible
 $query = $pdo_conv->prepare('SELECT c.id FROM convertibles c WHERE c.id = ? LIMIT 1');
-$query->execute(array($_POST['convertible']['id']));
+$query->execute([$_POST['convertible']['id']]);
 
 // Record new convertible
 if (!$query->fetchColumn()) {
     $query = $pdo_conv->prepare('INSERT INTO convertibles (id, name) VALUES (?, ?)');
-    $query->execute(array($_POST['convertible']['id'], $_POST['convertible']['name']));
+    $query->execute([$_POST['convertible']['id'], $_POST['convertible']['name']]);
 }
 
 // Loop through items
 foreach ($_POST['items'] as $item) {
     // Check for existing item
     $query = $pdo_conv->prepare('SELECT i.id FROM items i WHERE i.id = ? LIMIT 1');
-    $query->execute(array($item['id']));
+    $query->execute([$item['id']]);
 
     // Record new item
     if (!$query->fetchColumn()) {
         $query = $pdo_conv->prepare('INSERT INTO items (id, name) VALUES (?, ?)');
-        $query->execute(array($item['id'], $item['name']));
+        $query->execute([$item['id'], $item['name']]);
     }
 
     // Record new convertible-item
     $query = $pdo_conv->prepare('INSERT INTO convertible_item (entry_id, convertible_id, convertible_quantity, item_id, item_quantity) VALUES (?, ?, ?, ?, ?)');
-    $query->execute(array($entry_id, $_POST['convertible']['id'], $_POST['convertible']['quantity'], $item['id'], $item['quantity']));
+    $query->execute([$entry_id, $_POST['convertible']['id'], $_POST['convertible']['quantity'], $item['id'], $item['quantity']]);
 }
 
 sendResponse('success', "Thanks for the convertible info!");
