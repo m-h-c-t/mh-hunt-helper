@@ -9,7 +9,7 @@ require_once "common-header.php";
         <input id="item_type" type="hidden" value="loot">
         <?php
         if (!empty($_GET['item'])) {
-            print '<input id="prev_item" type="hidden" value="' . $_GET['item'] . '">';
+            print '<input id="prev_item" type="hidden" value="' . htmlspecialchars((string) $_GET['item']) . '">';
         } ?>
 
         <div class="input-group col-sm-6 col-sm-offset-3">

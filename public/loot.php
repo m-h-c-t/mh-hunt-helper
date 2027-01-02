@@ -7,8 +7,8 @@ $fluid_container = true;
 require_once "common-header.php";
 ?>
         <form id="search_options">
-        <input id="prev_item" type="hidden" value="<?php (!empty($_GET['item']) ? print $_GET['item'] : '') ?>">
-        <input id="prev_timefilter" type="hidden" value="<?php (!empty($_GET['timefilter']) ? print $_GET['timefilter'] : 'all') ?>">
+        <input id="prev_item" type="hidden" value="<?php (!empty($_GET['item']) ? print htmlspecialchars((string) $_GET['item']) : '') ?>">
+        <input id="prev_timefilter" type="hidden" value="<?php (!empty($_GET['timefilter']) ? print htmlspecialchars((string) $_GET['timefilter']) : 'all') ?>">
         <div class="input-group col-sm-6 col-sm-offset-3">
             <div class="input-group" style="width:100%">
                 <div class="input-group-addon"><strong>Loot:</strong></div>

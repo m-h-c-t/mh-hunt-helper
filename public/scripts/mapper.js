@@ -68,6 +68,11 @@ $( function() {
         }
     }
 
+    // Names come from submitted hunts, so they must never be read as HTML.
+    function escapeHtml(text) {
+        return $('<div>').text(text).html();
+    }
+
     function renderResultsTable(data) {
         var final_html = '<table id="results_table" class="table table-striped table-hover" style="width:100%"><thead><tr><th>Mouse/Item</th><th>Seen Maps</th><th>Rate per map</th></tr></thead><tbody>';
 
@@ -76,7 +81,7 @@ $( function() {
         data.forEach(function(row) {
             total_seen = row.total_maps + ' maps';
             final_html += '<tr><td>'
-                + row.mouse + '</td><td>'
+                + escapeHtml(row.mouse) + '</td><td>'
                 + row.seen_maps + '</td><td>'
                 + parseFloat(((row.rate)/100).toFixed(2)) + '%</td></tr>';
         });

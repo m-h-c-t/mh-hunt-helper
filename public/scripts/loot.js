@@ -85,6 +85,11 @@ $(function() {
         }
     }
 
+    // Names come from submitted hunts, so they must never be read as HTML.
+    function escapeHtml(text) {
+        return $('<div>').text(text).html();
+    }
+
     function renderResultsTable(data) {
         var show_per_hunt = $('#rate_per_hunt').is(':checked');
         var per_hunt_catch = '<th>Qty / Catch</th><th>Catches</th>'; // Per catch by default
@@ -97,9 +102,9 @@ $(function() {
 
         var all_stages = '';
         data.forEach(function(row) {
-            var stage = (row.stage ? row.stage : '');
+            var stage = (row.stage ? escapeHtml(row.stage) : '');
             all_stages += stage;
-            final_html += '<tr><td>' + row.location + '</td><td>' + stage + '</td><td>' + row.cheese + '</td><td>';
+            final_html += '<tr><td>' + escapeHtml(row.location) + '</td><td>' + stage + '</td><td>' + escapeHtml(row.cheese) + '</td><td>';
 
             if (show_per_hunt) {
                 final_html += parseFloat(row.total_drops / row.total_hunts).toPrecision(3) + '</td><td>' + row.total_hunts + '</td>';

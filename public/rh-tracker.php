@@ -16,7 +16,8 @@ if (!empty($data)) {
     $data = json_decode($data);
 
     if (!empty($data->rh->location)) {
-        $location = $data->rh->location;
+        // rh_intake.php already encodes the quotes in a reported sighting, so don't encode them twice.
+        $location = htmlspecialchars($data->rh->location, double_encode: false);
     }
 
     if ($data->rh->last_seen != 0) {
@@ -52,6 +53,7 @@ END;
 $query = $pdo->prepare('SELECT l.name, times_seen, 1, last_seen FROM aggr_rh_locations a JOIN locations l on a.location_id = l.id ORDER BY l.name ASC');
 $query->execute();
 while ($row = $query->fetch(PDO::FETCH_ASSOC)) {
+    $row = array_map(fn($value) => htmlspecialchars((string) $value), $row);
     echo "<tr><td>$row[name]</td><td>$row[times_seen]</td><td>" . round($row['times_seen'] / $totals['total_seen'] * 100, 2) . "&#37;</td><td>$row[last_seen]</td></tr>";
 }
 
@@ -70,6 +72,7 @@ END;
 $query = $pdo->prepare('SELECT t.date, l.name FROM rh_tracker t JOIN locations l on t.location_id = l.id ORDER BY date DESC');
 $query->execute();
 while ($row = $query->fetch(PDO::FETCH_ASSOC)) {
+    $row = array_map(fn($value) => htmlspecialchars((string) $value), $row);
     echo "<tr><td>$row[date]</td><td>$row[name]</td></tr>";
 }
 

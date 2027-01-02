@@ -68,6 +68,11 @@ $( function() {
         }
     }
 
+    // Names come from submitted hunts, so they must never be read as HTML.
+    function escapeHtml(text) {
+        return $('<div>').text(text).html();
+    }
+
     function renderResultsTable(data) {
         var final_html = '<table id="results_table" class="table table-striped table-hover" style="width:100%"><thead><tr>'
             + '<th>Convertible</th>'
@@ -81,7 +86,7 @@ $( function() {
         let seen_any = false;
         data.forEach(function(row) {
             seen_any = true;
-            final_html += '<tr><td>' + row.item + '</td><td>';
+            final_html += '<tr><td>' + escapeHtml(row.item) + '</td><td>';
             final_html += parseFloat((row.total_items / row.total).toPrecision(3)) + '</td><td>';
             if (row.single_opens == 0 || row.min_item_quantity == null || row.max_item_quantity == null) {
                 final_html += 'N/A</td><td>N/A</td>';
